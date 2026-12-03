@@ -3,7 +3,7 @@
 models/llm_client.py - Unified OpenRouter Client for Mathematical Reasoning Models
 
 Supports frontier mathematical & reasoning lineages via OpenRouter:
-- Claude Sonnet 4.5 (sonnet) & Haiku 4.5 (haiku)
+- Claude Sonnet 5.5 (sonnet) & Haiku 4.5 (haiku)
 - DeepSeek R1 (r1 / r1_full) & DeepSeek V4.1 Flash (deepseek)
 - Z.AI GLM 5.2 (glm)
 - Qwen 2.5 72B / Qwen 3.8 27B (qwen_math / qwen3)
@@ -30,7 +30,7 @@ DEFAULT_MODELS = {
     "qwen_math": "qwen/qwen-2.5-72b-instruct",
     "qwen3": "qwen/qwen3.8-27b",
     "mimo": "xiaomi/mimo-v2.6-flash",
-    "sonnet": "anthropic/claude-sonnet-4.5",
+    "sonnet": "anthropic/claude-sonnet-5.5",
     "haiku": "anthropic/claude-haiku-4.5",
 }
 
