@@ -2,8 +2,8 @@ name: Nightly Autonomous Research
 
 on:
   schedule:
-    # Runs every night at 02:00 UTC (04:00 CEST)
-    - cron: '0 2 * * *'
+    # Runs every night at 06:13 UTC (off-peak minute; staggered after World B to avoid overlap)
+    - cron: '13 6 * * *'
   workflow_dispatch:
     inputs:
       cycles:
