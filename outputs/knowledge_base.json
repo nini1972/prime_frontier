@@ -1,22 +1,22 @@
 {
   "domains": {
     "gap_dynamics": {
-      "attempts": 72,
-      "supported": 19,
+      "attempts": 73,
+      "supported": 20,
       "falsified": 48,
       "errors": 3,
       "timeout": 0,
       "duplicates": 2,
-      "last_run": "2026-12-09 06:52:48"
+      "last_run": "2026-12-10 06:42:45"
     },
     "modular_bias_mod10": {
-      "attempts": 74,
+      "attempts": 75,
       "supported": 19,
-      "falsified": 50,
+      "falsified": 51,
       "errors": 4,
       "timeout": 0,
       "duplicates": 1,
-      "last_run": "2026-12-09 06:56:29"
+      "last_run": "2026-12-10 06:38:49"
     },
     "prime_powers": {
       "attempts": 71,
@@ -28,22 +28,22 @@
       "last_run": "2026-12-09 06:59:54"
     },
     "goldbach_partitions": {
-      "attempts": 75,
-      "supported": 23,
+      "attempts": 76,
+      "supported": 24,
       "falsified": 43,
       "errors": 2,
       "timeout": 2,
       "duplicates": 5,
-      "last_run": "2026-12-09 07:05:12"
+      "last_run": "2026-12-10 06:53:29"
     },
     "modular_bias_mod30": {
-      "attempts": 89,
-      "supported": 26,
+      "attempts": 90,
+      "supported": 27,
       "falsified": 56,
       "errors": 2,
       "timeout": 0,
       "duplicates": 5,
-      "last_run": "2026-12-08 06:39:25"
+      "last_run": "2026-12-10 06:54:37"
     },
     "zeta_harmonics": {
       "attempts": 80,
@@ -55,40 +55,40 @@
       "last_run": "2026-12-09 06:48:15"
     },
     "chebyshev_race": {
-      "attempts": 23,
-      "supported": 13,
+      "attempts": 24,
+      "supported": 14,
       "falsified": 10,
       "errors": 0,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-09 06:38:11"
+      "last_run": "2026-12-10 06:50:10"
     },
     "prime_constellations": {
-      "attempts": 22,
-      "supported": 7,
+      "attempts": 23,
+      "supported": 8,
       "falsified": 14,
       "errors": 1,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-09 06:50:58"
+      "last_run": "2026-12-10 06:45:33"
     },
     "multiplicative_walk": {
-      "attempts": 23,
-      "supported": 8,
+      "attempts": 24,
+      "supported": 9,
       "falsified": 12,
       "errors": 2,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-09 06:36:17"
+      "last_run": "2026-12-10 06:36:23"
     },
     "smooth_numbers": {
-      "attempts": 23,
-      "supported": 8,
+      "attempts": 24,
+      "supported": 9,
       "falsified": 14,
       "errors": 0,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-09 06:43:45"
+      "last_run": "2026-12-10 06:43:43"
     }
   },
   "models": {
@@ -108,22 +108,64 @@
       "errors": 13
     },
     "sonnet": {
-      "attempts": 271,
-      "success": 250,
+      "attempts": 274,
+      "success": 253,
       "errors": 17
     },
     "glm": {
-      "attempts": 66,
-      "success": 62,
+      "attempts": 69,
+      "success": 65,
       "errors": 4
     },
     "deepseek": {
-      "attempts": 61,
-      "success": 61,
+      "attempts": 63,
+      "success": 63,
       "errors": 0
     }
   },
   "confirmed_laws": [
+    {
+      "id": "PRIME-CONJ-1796885677",
+      "name": "Singular-Series \u00d7 Exponential Gap Law with Cram\u00e9r-Zero Slope Separation",
+      "domain": "modular_bias_mod30",
+      "timestamp": "2026-12-10 06:54:37"
+    },
+    {
+      "id": "PRIME-CONJ-1796885609",
+      "name": "Logarithmic Position-Tilt Law with Prime-Rigidity Separation for the Pooled Goldbach Smaller-Prime Distribution",
+      "domain": "goldbach_partitions",
+      "timestamp": "2026-12-10 06:53:29"
+    },
+    {
+      "id": "PRIME-CONJ-1796885410",
+      "name": "Bounded-Variance Rubinstein\u2013Sarnak Freezing with Null Separation (BVRS-8)",
+      "domain": "chebyshev_race",
+      "timestamp": "2026-12-10 06:50:10"
+    },
+    {
+      "id": "PRIME-CONJ-1796885133",
+      "name": "Pooled Inverse-Variance Damped Race Law (PIV-DR)",
+      "domain": "prime_constellations",
+      "timestamp": "2026-12-10 06:45:33"
+    },
+    {
+      "id": "PRIME-CONJ-1796885023",
+      "name": "Local-Saddle Prime-Divisibility Tilt Law for Friable Integers (LS-PDT)",
+      "domain": "smooth_numbers",
+      "timestamp": "2026-12-10 06:43:43"
+    },
+    {
+      "id": "PRIME-CONJ-1796884965",
+      "name": "Mod-3 Consecutive-Gap Repetition Exclusion (M3-CGRE)",
+      "domain": "gap_dynamics",
+      "timestamp": "2026-12-10 06:42:45"
+    },
+    {
+      "id": "PRIME-CONJ-1796884583",
+      "name": "Hall-Type Sub-Poisson Rigidity Law for Squarefree Short-Window Counts (Exact Singular-Series Variance Spectrum)",
+      "domain": "multiplicative_walk",
+      "timestamp": "2026-12-10 06:36:23"
+    },
     {
       "id": "PRIME-CONJ-1796799912",
       "name": "Corrected-Null Goldbach Residual Anti-Persistence (CN-GRAP)",
@@ -1122,17 +1164,6 @@
     }
   ],
   "seen_signatures": [
-    "modular_bias_mod30::attraction|enhanced|repulsion::alpha|attraction|but|can|captures|cdot|classes|consecutive|constant|cos|data|effect|effects|empirical|expected|follow|frac|function|given|harmonic|hypothesize|incorporates|inversely|left|magnitude|modeled|modulo|negative|not|numbers|p_n|pattern|positive|probabilities|probability|proportional|r_i|r_j|repulsion|residue|resonance|right|small|specific|specifically|strength|term|transition|uniform::Enhanced Modular Repulsion and Attraction",
-    "goldbach_partitions::gap|goldbach|partitions|resonance::absolute|around|bounded|cdot|constant|counting|denote|density|even|exhibits|frac|function|g_k|gap|goldbach|infty|left|leq|limsup_|log|mean|number|oscillations|overline|p_k|partition|partitions|prod_|rho|right|slowly|some|specifically|sqrt|states|sum_|varying|weighted::Prime Gap Resonance in Goldbach Partitions",
-    "goldbach_partitions::convergence|density::approx|based|can|constant|converges|data|denote|empirical|estimate|even|expressed|frac|goldbach|grows|hardy|heuristic|hypothesize|infty|integer|lim_|littlewood|mathematically|mean|number|observed|partitions|ratio|sum_::Goldbach Partition Density Convergence",
-    "goldbach_partitions::density|oscillation::amplitude|approx|arithmetic|around|bounded|capture|cdot|constant|converges|corrections|decay|deep|denote|density|distributions|even|exhibits|frac|goldbach|grows|hardy|heuristic|large|left|leq|like|limiting|littlewood|logarithmic|normalized|number|oscillations|partition|partitions|rho|right|roughly|sequence|specifically|sqrt|structure|sufficiently|suggests|universal|while::Goldbach Partition Density Oscillation",
-    "modular_bias_mod30::amplification|quadratic::behavior|beyond|bias|cdot|character|chi|clustering|concordant|consecutive|correlation|effect|enhanced|equiv|exhibit|exhibits|frac|jacobi|left|lemke|mathbb|mid|modulo|oliver|p_n|pmod|product|quadratic|r_1|r_2|residue|right|soundararajan|specifically|strong|suggests|symbol|transition::Quadratic Residue Amplification Hypothesis",
-    "goldbach_partitions::density::based|below|bounded|constant|data|denote|empirical|even|frac|geq|goldbach|hypothesize|infty|integer|large|liminf_|number|partitions|positive|propose|ratio|specifically|sufficiently::Asymptotic Goldbach Partition Density",
-    "zeta_harmonics::gap|resonance|zeta::absolute|amplitude|cdot|constant|constructive|cos|coupling|deep|distribution|exhibits|frac|frequencies|function|g_n|gamma_k|gap|harmonic|imaginary|interference|irregularities|large|left|lfloor|local|log|non|p_n|parts|reflects|resonance|rfloor|riemann|right|spectral|sqrt|states|sufficiently|sum_|trivial|zeros|zeta::Zeta-Prime Gap Resonance Conjecture",
-    "modular_bias_mod10::bias|enhanced::any|attracted|bias|consecutive|consider|data|denote|denoted|empirical|exhibit|formally|frac|left|less|mod|modulo|number|numbers|p_n|probability|repelled|residue|right|sequence|shows|specifically|strongly|than|their|transition|transitioning|transitions|while::Enhanced Residue Transition Bias",
-    "gap_dynamics::gap|harmonic|resonance::alpha|approx|arising|asymptotic|beta|captures|convergence|correction|corrections|denote|density|distribution|exhibits|frac|g_k|gap|h_n|harmonic|index|irregularities|left|log|logarithmic|normalized|oscillatory|p_k|represents|right|states|sum_|term::Harmonic Gap Resonance Conjecture",
-    "goldbach_partitions::gap|goldbach|resonance::approx|bound|cdot|constant|containing|denote|density|even|exhibits|frac|gamma_k|gap|goldbach|harmonic|large|left|length|leq|lfloor|number|p_k|partition|partitions|rfloor|rho|right|size|sliding|some|sqrt|sufficiently|text|universal|var|variance|weighted|windows::Prime Gap Goldbach Resonance",
-    "prime_powers::power|resonance|sieve::bound|captures|cdot|composites|decay|deep|denote|efficiency|eliminated|exhibit|frac|geometric|harmonic|influence|interval|its|large|leq|lfloor|line|log|new|number|odd|power|quadratic|r_p|relationship|resonance|rfloor|s_p|sieve|sieving|sqrt|starting|sufficiently|threshold|universal|values::Prime Power Sieve Resonance",
     "modular_bias_mod10::asymmetry::asymmetry|based|data|denote|empirical|exhibit|followed|likely|mathematically|mod|more|observe|probabilities|probability|residue|residues|reverse|specific|specifically|state|than|transition|transitions::Prime Residue Transition Asymmetry",
     "goldbach_partitions::logarithmic::analogue|approx|approximately|asserts|baseline|below|bound|cannot|cdot|constant|correction|density|drop|even|exhibits|fluctuate|fluctuations|frac|function|fundamental|geq|goldbach|governed|hardy|heuristic|infty|integers|large|left|littlewood|logarithmic|lower|may|minus|partition|right|significantly|sim|specifically|sqrt|sufficiently|term|twin|vanishes|while::Logarithmic Goldbach Resonance Conjecture",
     "modular_bias_mod30::harmonic|residue|resonance::alpha|approx|beta|cdot|consecutive|constants|correlation|denote|dissonance|distance|empirical|enhanced|equiv|exhibits|frac|harmonic|inverse|left|p_n|pmod|predicts|probability|r_i|r_j|residues|resonance|right|should|sin|specifically|suppressed|those|transition|transitions|while::Prime Residue Harmonic Resonance Conjecture",
@@ -1721,6 +1752,17 @@
     "prime_powers::attrition|correction|factor|least|order|second|singular::approx|arising|arithmetic|bigl|bigr|boundary|buchstab|c_p|coherent|constant|contrast|correction|correlation|cram|density|discreteness|drift|effects|exact|exists|expectation|fitted|floor|frac|frac1q|generic|genuinely|hence|improvement|independent|least|lpf|mae|mathrm|mertens|model|must|negligible|noise|not|null|odd|order|poisson|predictor|process|prod_|product|qquad|random|same|scale|second|sieve|singular|sqrt|squares|stable|substack|sum_p|text|there|type|universal|weighted|widehat|yield::Second-Order Mertens Singular Correction Law for Least-Prime-Factor Attrition",
     "prime_powers::arithmetic|artifact|constant|counts|dispersion|factor|least|rigidity|universal::002|1179|1486|2215|2732|302|355|6611|6615|6616|6617|any|approx|approx0|arithmetic|artifact|because|bigl|bigr|boundary|boxed|buchstab|c_0|c_p|can|carries|confirm|constant|content|contrast|correct|corrected|correction|correlations|counting|covariance|cram|decomposition|deterministic|diagnosis|discreteness|dispersion|drift|empirical|every|failed|falsification|fitted|fluctuations|forces|frac|gain|genuinely|half|hence|identical|independent|indicators|indistinguishable|ingredient|initial|interval|itself|just|large|least|left|like|lives|lpf|mae|marking|mathbf|mathcal|mathrm|mean|mechanical|mechanics|model|models|montgomery|multiplicative|noise|normalized|not|null|numerically|open|operatorname|output|pipeline|pipelines|pm0|poisson|produce|projection|protocol|pure|qquad|random|ratios|real|replica|reproduce|residual|rho|right|rigidity|same|scale|scales|set|shares|shot|sieve|sigma|sigma_|signature|since|small|smaller|soundararajan|sqrt|squares|stable|std|suppression|term|tier|trend|two|type|unambiguous|universal|varepsilon_p|variance|weighted|widehat::Universal Sieve-Artifact Constant and Arithmetic Rigidity Dispersion Law for Least-Prime-Factor Counts",
     "goldbach_partitions::anti|count|glssrap|local|persistence|residual|series|singular::160000|20000|40000|80000|already|anti|any|approx|arithmetic|autocorrelation|baseline|bigl|bigr|but|come|computed|contrast|control|corr|corrects|corresponding|count|cram|data|denote|density|effect|even|every|frac|gap|gaps|geometry|glssrap|goldbach|hardy|has|independent|ladder|lag|large|least|leaving|littlewood|local|mathrm|mechanism|memory|mid|model|more|moreover|multiplicative|must|near|negative|normalization|not|partition|persistence|persistent|prod_|pure|qquad|random|removes|residual|rho_2|scale|series|shared|simultaneously|singular|small|strictly|structure|suppresses|suppression|text|than|therefore|thus|window::Goldbach Partition Count's Local Singular-Series Residual Anti-Persistence (GLSSRAP)",
-    "goldbach_partitions::anti|corrected|grap|null|persistence|residual::20000|445|actual|after|anti|applying|approaches|approx|arithmetic|artefact|autocorrelation|because|bias|bigl|bigr|compared|constant|corr|correct|correlated|count|cram|data|density|divisibility|effect|even|every|expected|factor|failed|frac|g_c|gap|geometry|goldbach|grap|hardy|has|incorrectly|induced|initial|injects|its|lacks|lag|littlewood|mathrm|mean|memory|mid|moreover|near|negative|non|normalization|normalized|not|null|partition|persistence|prod_|qquad|r_c|random|refined|removing|residual|retains|rho_2|scale|series|set|singular|spurious|strong|therefore|true|was|whereas|while|window|zero::Corrected-Null Goldbach Residual Anti-Persistence (CN-GRAP)"
+    "goldbach_partitions::anti|corrected|grap|null|persistence|residual::20000|445|actual|after|anti|applying|approaches|approx|arithmetic|artefact|autocorrelation|because|bias|bigl|bigr|compared|constant|corr|correct|correlated|count|cram|data|density|divisibility|effect|even|every|expected|factor|failed|frac|g_c|gap|geometry|goldbach|grap|hardy|has|incorrectly|induced|initial|injects|its|lacks|lag|littlewood|mathrm|mean|memory|mid|moreover|near|negative|non|normalization|normalized|not|null|partition|persistence|prod_|qquad|r_c|random|refined|removing|residual|retains|rho_2|scale|series|set|singular|spurious|strong|therefore|true|was|whereas|while|window|zero::Corrected-Null Goldbach Residual Anti-Persistence (CN-GRAP)",
+    "multiplicative_walk::counts|exact|hall|poisson|rigidity|series|short|singular|spectrum|squarefree|sub|type|variance|window::128|also|arithmetic|asymp|autocovariance|baseline|because|below|bernoulli|bigl|bigr|bius|cancels|contrast|count|density|equivalently|exactly|form|frac|ge1|hall|has|indicator|informational|linear|local|log|mathbb|mathrm|mean|mid|null|o_n|output|permutation|point|poissonian|prints|prod_|prod_p|qquad|random|regime|script|series|several|short|side|singular|slope|smaller|sqrt|squarefree|sub|sum_|sum_h|sums|tfrac|therefore|times|two|uniform|var|variance|w_h|well|window|write::Hall-Type Sub-Poisson Rigidity Law for Squarefree Short-Window Counts (Exact Singular-Series Variance Spectrum)",
+    "modular_bias_mod10::chain|conditional|decay|information|memory|order|second|tcid|triple::any|asymptotic|beyond|bias|biased|bmod|both|calibrated|carry|cdot10|chain|conditional|consecutive|constant|constellation|contrasts|control|corrections|cram|data|effect|equiv|every|exceed|faster|frac|genuine|hardy|has|hence|how|i_2|indistinguishable|information|interaction|invisible|its|killing|lag|law|lemke|littlewood|log|marginals|markov|matrix|matter|memory|mid|model|must|mutual|neq|nonzero|not|null|nulls|obeys|oliver|order|p_n|pairwise|permuted|phenomenon|point|preserving|proves|qquad|r_n|random|randomly|real|residue|scale|sequence|series|shuffled|singular|soundararajan|statistically|strongly|structurally|structure|sum_|tcid|temporal|term|transient|transition|transitions|triple|two|while|yield::Second-Order Chain-Memory Law (Triple Conditional Information Decay, TCID)",
+    "modular_bias_mod10::chain|decay|logarithmic|memory|qld|quartic::0408|0523|0688|0987|150|256|259|275|350|against|any|approx|assumed|below|beyond|bias|both|boxed|calibrated|carries|cdot10|chain|conditional|constellation|content|contraction|correlation|cram|data|decaying|decisively|deviation|deviations|diagnosing|distinct|each|empirical|entering|essentially|exponent|falsified|forcing|four|frac|functional|give|gives|i_2|information|invariant|invisible|largest|law|log|los|magnitude|markov|mod|moreover|mutual|null|obeys|order|orders|pairwise|positive|powers|qld|qquad|quad|quadratic|quantity|quartic|real|refined|refute|regression|rescaled|residue|scale|scales|signature|sim|slope|still|structurally|tcid|term|three|transient|triple|true|two::Quartic Logarithmic Decay of Chain Memory (QLD / I\u2082 \u221d ln\u207b\u2074x)",
+    "gap_dynamics::cgre|consecutive|exclusion|repetition::among|anti|arithmetic|away|baseline|big|bounded|can|carried|check|class|consequently|consist|contrast|control|count|cram|decreasing|denominator|density|divisibility|element|entire|equal|equiv|event|events|every|exact|exactly|exceptional|exclusion|forcing|frac|fraction|g_n|gaps|gate|grow|growing|grows|hence|independent|integers|kernel|law|left|like|magnitude|mathbb|mathcal|mid|monotone|must|nmid|non|not|null|numerator|occur|one|only|orders|p_n|pmod|population|produces|quantitative|r_3|random|ratio|repetition|repetitions|right|secondary|sequence|set|sim|single|slowly|subset|text|then|therefore|triple|triviality|whereas::Mod-3 Consecutive-Gap Repetition Exclusion (M3-CGRE)",
+    "smooth_numbers::divisibility|integers|local|pdt|saddle|tilt::absolute|alpha|also|approx|baseline|baselines|bullet|cdot10|dickman|divisible|drift|error|estimate|every|exact|f_p|fixed|form|frac|fraction|has|hat|hildebrand|integers|its|last|left|lfloor|local|mathrm|most|naive|numbers|order|out|phi_2|prediction|predicts|psi|qquad|quantifies|ratio|regression|residual|residue|rfloor|rho|right|round|saddle|sample|scale|slope|small|smooth|solve|solves|sqrt|sum_|tenenbaum|text|therefore|tilt|tilted|toward|two|uniform|zeta::Local-Saddle Prime-Divisibility Tilt Law for Friable Integers (LS-PDT)",
+    "prime_constellations::decay|log|triplet|trld::026|046|0655|827|860|883|advantage|anchored|approx|arithmetic|asymmetry|asymptotically|band|baseline|bias|big|both|branch|c_n|calibrated|cannot|cdot10|class|classes|coincide|conditional|contrasts|control|cousin|cram|cramer_random_primes|decay|decaying|declared|disjoint|driven|enter|equiv|equivalently|every|everywhere|exact|exactly|exceed|forces|frac|give|giving|hardy|have|identical|law|left|lemke|littlewood|live|log|magnitude|mandatory|mathrm|med|mod|must|natural|noise|null|obeys|observable|observed|occupancy|oliver|order|passes|pmod|poisson|predicts|profiles|qquad|race|ratio|raw|residue|right|same|series|sigma_a|signed|since|singular|snapshot|soundararajan|sqrt|statistical|stays|text|their|tie|times|triplets|trivial_null|trld|two|type|while|whose|zero::Triplet Race Log-Decay Law (TRLD)",
+    "prime_constellations::damped|inverse|piv|pooled|variance::026|046|860|a_i|anchor|approx|arithmetic|band|baseline|bias|big|breaking|but|c_i|c_n|calibrated|cannot|cdot10|coefficient|correct|counter|cram|data|demanding|detectable|diagnosis|dominates|draw|effect|estimator|even|evidence|failed|falls|falsification|frac|ge2|gives|hat|high|inflated|inverse|jointly|law|left|mathcal|mathrm|mod|n_i|noise|null|object|only|out|overfitting|per|pool|pooled|pools|precise|probability|produces|published|qquad|quad|race|random|real|reasons|refined|right|sample|sampling|scale|scales|score|separates|sharp|sigma_|significance|sim|single|size|snapshot|sqrt|statistic|statistically|sum_i|tfrac|then|though|trld|true|two|unattainable|varepsilon_n|variance|visible|w_i|was|weighted|which|while|wrong::Pooled Inverse-Variance Damped Race Law (PIV-DR)",
+    "chebyshev_race::freezing|log|ltsmf|moment|second|time::bias|bigl|bigr|cdot|cdots|chebyshev|conjecture_name|delta|equ|equiv|frac|freezing|increments|law|log|ltsmf|mathematical_formulation|mod|moment|normalized|pmod|q_1|q_2|race|rubinstein|sarnak|second|sqrt|time::Log-Time Second-Moment Freezing Law for the Mod-8 Chebyshev Race (LTSMF-8)",
+    "chebyshev_race::bounded|bvrs|freezing|null|rubinstein|sarnak|separation|variance::bias|bigl|bigr|bounded|bvrs|cdot|chebyshev|conjecture_name|frac|freezing|half|mat|mathcal|mathematical_formulation|mathrm|mod|mu_|normalized|null|real|rubinstein|sarnak|scale|separation|sqrt|statistics|text|upper|variance|window|windowed::Bounded-Variance Rubinstein\u2013Sarnak Freezing with Null Separation (BVRS-8)",
+    "goldbach_partitions::distribution|logarithmic|pooled|position|rigidity|separation|smaller|tilt::approx|arithmetic|automatically|averaged|averages|baseline|because|big|but|cdf|content|cram|data|decay|decays|densities|density|distance|distances|empirical|even|every|expected|f_n|fix|flat|fluctuations|follow|frac|frac1|gives|goldbach|governed|have|hence|here|hi_t|independent|integers|kolmogorov|lambda|law|lceil|lo_t|log|m_n|max|measure|model|naive|namely|obeys|odd|order|out|overline|pair|poisson|pool|pooled|position|proportional|qquad|random|range|rate|rceil|region|restricted|rigidity|runs|same|scale|seed|separation|series|shape|sim|singular|size|smooth|sqrt|sum_|sup_t|text|then|tilt|times10|true|two|uni|variable|window::Logarithmic Position-Tilt Law with Prime-Rigidity Separation for the Pooled Goldbach Smaller-Prime Distribution",
+    "modular_bias_mod30::cram|exponential|separation|series|singular|slope::120|among|any|approx|arithmetic|band|bias|carried|carry|check|class|consecutive|content|contrast|converges|correlate|count|cram|decay|declared|density|e_d|elasticity|empirical|entire|equiv|equivalently|even|excesses|f_g|factor|fitted|fitting|frac|frequency|gap|gaps|generic|hardy|hat|heuristic|identical|implied|jointly|lambda|law|least|littlewood|log|logs|mandatory|matrix|mid|mod|multiplicative|must|noise|normalized|not|null|observed|operator|pair|parameter|pass|poisson|predict|prod_|propto|qquad|random|rank|real|regression|residue|run|secondary|separation|series|sigma|since|singular|squares|structural|structure|sum_|taking|text|transition|trivial_null|two|valid|verifies|weighted|wide|without|yield::Singular-Series \u00d7 Exponential Gap Law with Cram\u00e9r-Zero Slope Separation"
   ]
 }
