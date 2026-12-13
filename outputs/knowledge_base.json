@@ -1,13 +1,13 @@
 {
   "domains": {
     "gap_dynamics": {
-      "attempts": 75,
-      "supported": 21,
+      "attempts": 76,
+      "supported": 22,
       "falsified": 49,
       "errors": 3,
       "timeout": 0,
       "duplicates": 2,
-      "last_run": "2026-12-12 06:41:30"
+      "last_run": "2026-12-13 06:51:23"
     },
     "modular_bias_mod10": {
       "attempts": 77,
@@ -19,76 +19,76 @@
       "last_run": "2026-12-12 06:59:55"
     },
     "prime_powers": {
-      "attempts": 73,
-      "supported": 16,
+      "attempts": 74,
+      "supported": 17,
       "falsified": 48,
       "errors": 4,
       "timeout": 2,
       "duplicates": 3,
-      "last_run": "2026-12-12 06:56:29"
+      "last_run": "2026-12-13 06:51:04"
     },
     "goldbach_partitions": {
-      "attempts": 78,
-      "supported": 26,
+      "attempts": 79,
+      "supported": 27,
       "falsified": 43,
       "errors": 2,
       "timeout": 2,
       "duplicates": 5,
-      "last_run": "2026-12-12 06:54:57"
+      "last_run": "2026-12-13 06:45:35"
     },
     "modular_bias_mod30": {
-      "attempts": 90,
-      "supported": 27,
+      "attempts": 91,
+      "supported": 28,
       "falsified": 56,
       "errors": 2,
       "timeout": 0,
       "duplicates": 5,
-      "last_run": "2026-12-10 06:54:37"
+      "last_run": "2026-12-13 06:54:29"
     },
     "zeta_harmonics": {
-      "attempts": 82,
+      "attempts": 83,
       "supported": 28,
-      "falsified": 39,
+      "falsified": 40,
       "errors": 3,
       "timeout": 4,
       "duplicates": 8,
-      "last_run": "2026-12-12 06:51:19"
+      "last_run": "2026-12-13 06:43:31"
     },
     "chebyshev_race": {
-      "attempts": 26,
-      "supported": 16,
+      "attempts": 27,
+      "supported": 17,
       "falsified": 10,
       "errors": 0,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-12 06:34:10"
+      "last_run": "2026-12-13 06:31:17"
     },
     "prime_constellations": {
-      "attempts": 25,
-      "supported": 9,
+      "attempts": 26,
+      "supported": 10,
       "falsified": 15,
       "errors": 1,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-12 06:37:40"
+      "last_run": "2026-12-13 06:39:03"
     },
     "multiplicative_walk": {
-      "attempts": 26,
+      "attempts": 27,
       "supported": 9,
-      "falsified": 14,
+      "falsified": 15,
       "errors": 2,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-12 06:46:28"
+      "last_run": "2026-12-13 06:35:41"
     },
     "smooth_numbers": {
-      "attempts": 26,
-      "supported": 10,
+      "attempts": 27,
+      "supported": 11,
       "falsified": 15,
       "errors": 0,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-12 06:35:57"
+      "last_run": "2026-12-13 06:32:06"
     }
   },
   "models": {
@@ -108,22 +108,64 @@
       "errors": 13
     },
     "sonnet": {
-      "attempts": 280,
-      "success": 259,
+      "attempts": 283,
+      "success": 262,
       "errors": 17
     },
     "glm": {
-      "attempts": 75,
-      "success": 71,
+      "attempts": 78,
+      "success": 74,
       "errors": 4
     },
     "deepseek": {
-      "attempts": 69,
-      "success": 69,
+      "attempts": 72,
+      "success": 72,
       "errors": 0
     }
   },
   "confirmed_laws": [
+    {
+      "id": "PRIME-CONJ-1797144869",
+      "name": "Excess Eigenvalue Stability of Mod-30 Prime Transitions over Cram\u00e9r Null",
+      "domain": "modular_bias_mod30",
+      "timestamp": "2026-12-13 06:54:29"
+    },
+    {
+      "id": "PRIME-CONJ-1797144683",
+      "name": "Joint Residue Admissible-Class Amplification Law (JRAA-\u03c6/\u03c9)",
+      "domain": "gap_dynamics",
+      "timestamp": "2026-12-13 06:51:23"
+    },
+    {
+      "id": "PRIME-CONJ-1797144664",
+      "name": "Integrated-Buchstab Rough-Density Law for the p\u00b2-Retention Fraction (finite-size, \u03c0(p)-corrected)",
+      "domain": "prime_powers",
+      "timestamp": "2026-12-13 06:51:04"
+    },
+    {
+      "id": "PRIME-CONJ-1797144335",
+      "name": "Goldbach Residual Omega-Orthogonality Law",
+      "domain": "goldbach_partitions",
+      "timestamp": "2026-12-13 06:45:35"
+    },
+    {
+      "id": "PRIME-CONJ-1797143943",
+      "name": "Twin\u2013Twin Divisor-Resonance Spectrum (TT-DRS): the (0,2,h,h+2) Pair-Correlation Law on h = 6m",
+      "domain": "prime_constellations",
+      "timestamp": "2026-12-13 06:39:03"
+    },
+    {
+      "id": "PRIME-CONJ-1797143526",
+      "name": "Dickman Argument Additivity for Joint Small-Prime Divisibility of Friable Integers (DAA-JPD)",
+      "domain": "smooth_numbers",
+      "timestamp": "2026-12-13 06:32:06"
+    },
+    {
+      "id": "PRIME-CONJ-1797143477",
+      "name": "Four-Class Terminal-Rank Law for the Mod-8 Prime Race (TRL-8)",
+      "domain": "chebyshev_race",
+      "timestamp": "2026-12-13 06:31:17"
+    },
     {
       "id": "PRIME-CONJ-1797058497",
       "name": "Goldbach Record-Ceiling Arithmetic Concentration Law (class-shuffled surrogate calibrated)",
@@ -1218,19 +1260,6 @@
     }
   ],
   "seen_signatures": [
-    "modular_bias_mod10::attraction|repulsion::000|02838|09669|100|a_1|a_2|a_k|approx|attraction|autocorrelation|being|cdot|consecutive|data|empirical|excess|exhibit|extend|frac|given|hypothesize|lag|larger|left|modular|modulo|more|negative|observed|patterns|repulsion|residue|right|set|significantly|similar|specifically|sum_|than|transitions|will::Prime Residue Repulsion and Attraction",
-    "prime_powers::power|resonance|sieve::approx|being|cdot|coefficient|coefficients|composites|contribute|denote|dominant|eliminated|exhibit|frac|harmonic|interval|large|larger|left|leq|less|log|new|number|odd|predicts|process|proportionally|r_p|resonance|right|s_p|sieving|sqrt|starting|states|structure|sufficiently|term::Prime Power Sieve Resonance",
-    "modular_bias_mod30::bias|enhanced::classes|consider|denote|equiv|frac|given|greater|higher|modulo|more|number|p_n|pmod|probability|ratio|residue|set|significantly|specifically|states|than|transition|uniform|which::Enhanced Modular Bias Conjecture",
-    "gap_dynamics::gap|harmonic|resonance::085|approx|cdot|considered|critical|denote|density|divisible|exhibit|exists|form|frac|function|g_k|gap|gaps|harmonic|indicator|large|mathbf|multiplicative|not|number|p_k|predominantly|rho|size|specific|states|structure|sum_|tau|there|they|threshold|total::Harmonic Gap Resonance Conjecture",
-    "modular_bias_mod30::enhanced|repulsion|self::classes|consecutive|consider|denote|distribution|empirical|expectation|having|less|lower|modulo|next|number|p_n|probability|r_n|residue|same|sequence|significantly|specifically|than|uniform::Enhanced Repulsion for Self-Transitions Modulo 30",
-    "modular_bias_mod30::asymmetric|decay::alpha|approx|beta_|bias|biases|cdot|circular|consecutive|decay|denote|depends|distance|equiv|exhibit|exponents|frac|gamma|governed|law|leq|log|min|modulo|number|p_n|pair|pairs|pmod|power|r_1|r_2|residue|residues|sim|specific|specifically|sum_|then|transition|universal::Prime Residue Transition Asymmetric Decay",
-    "gap_dynamics::dominance|frequency|sexy::000th|100|always|any|combined|cousin|data|empirical|formally|frequency|gaps|given|greater|higher|interval|large|number|numbers|observe|respectively|sexy|significantly|sufficiently|than|twin|will::Sexy Prime Frequency Dominance",
-    "modular_bias_mod10::damping|oscillation::alpha|amplification|approx|b_n|beta|bias|biases|cdot|component|constant|cross|cumulative|damping|denote|equiv|exhibits|exists|frac|function|indicator|infty|mathbf|maximal|observed|oscillatory|p_n|pmod|polynomial|residue|residues|self|sim|states|sum_|t_n|text|there|transition|transitions|universal|while::Prime Residue Oscillation Damping Conjecture",
-    "gap_dynamics::gap|harmonic|resonance::845|alpha|amplitude|approx|around|cdot|constant|decaying|denote|density|exhibits|frac|g_k|gap|harmonic|left|leq|log|logarithmic|mean|oscillations|p_k|phase|phi|rho_h|right|sin|specifically|sqrt|states|sum_|value::Harmonic Gap Resonance Conjecture",
-    "gap_dynamics::density|enhanced|twin::32032|after|any|approx|approximately|c_2|cdot|constant|denote|density|enhanced|frac|g_m|gap|gaps|interval|least|leq|maximal|number|occurring|pairs|pi_2|specifically|suggests|theorem|twin|vicinity::Enhanced Twin Prime Density",
-    "zeta_harmonics::gap|hypothesis|resonance|zeta::away|bias|cdot|coefficient|cos|coupling|deep|due|exhibits|frac|frequency|g_k|g_n|gamma_k|gap|gaps|harmonic|hidden|imaginary|large|left|log|modulation|multiplicative|non|oscillatory|p_n|parts|reflects|resonance|riemann|right|sequence|specifically|states|structure|sufficiently|sum_|synchronizes|systematic|trivial|zero|zeros|zeta::Zeta-Prime Gap Resonance Hypothesis",
-    "gap_dynamics::gap|harmonic|resonance::781|approx|consecutive|constant|denote|exists|frac|g_i|g_n|gap|gaps|h_n|harmonic|infty|lim_|log|mean|number|p_n|sum_|there::Prime Gap Harmonic Resonance",
-    "modular_bias_mod30::amplification::amplified|arithmetic|beyond|denote|equiv|exhibit|expectation|formally|function|loops|mathbb|maximally|min|modular|p_n|pmod|resonance|self|states|suppressed|systematically|transition|transitions|uniform|while::Modular Resonance Amplification Hypothesis",
     "modular_bias_mod10::decay::asymptotic|autocorrelation|bridges|but|c_k|clustering|constant|correlation|correlations|decay|denote|effects|equiv|excess|exhibits|exponential|faster|frac|function|fundamental|harmonic|law|local|log|logarithmic|mathbb|mechanism|negative|p_i|p_n|pmod|polynomial|randomness|reflects|repulsion|residue|rho_k|sign|sim|slower|some|sqrt|suggests|sum_|than|transition|universal::Prime Residue Harmonic Decay",
     "modular_bias_mod30::bias|consecutive|enhanced::consecutive|deviates|higher|lower|mid|modulo|p_n|pairs|predicts|probability|r_n|residues|significantly|specific|specifically|than|their|transition|uniform::Enhanced Modular Bias for Consecutive Primes",
     "zeta_harmonics::gap|resonance|zeta::alignment|approx|bar|connections|correlation|corresponding|cos|critical|deep|denote|distribution|exhibit|exists|explicit|formula|frac|frequencies|function|g_j|gamma_k|gap|harmonic|imaginary|irregularities|left|log|logarithmic|mean|non|oscillatory|parts|r_n|range|reflecting|resonance|riemann|right|structure|suggests|sum_|terms|there|threshold|trivial|zero|zeros|zeta::Zeta-Prime Gap Resonance Conjecture",
@@ -1817,6 +1846,19 @@
     "goldbach_partitions::arithmetic|calibrated|ceiling|class|concentration|record|shuffled|surrogate::about|almost|also|arithmetic|baselines|beat|because|blind|calibration|cannot|class|closer|comet|computed|concentration|control|correlations|count|counts|cram|dependent|destroys|earlier|entirely|even|fall|gap|global|goldbach|hardy|has|high|its|k_0|k_data|k_s|lie|littlewood|max_|maximum|mean|means|median|much|noise|number|numbers|only|other|partition|parts|pipeline|prediction|preserves|process|produced|random|real|reason|record|records|reproduced|residual|residuals|same|scalar|set|should|shuffle|shuffled|smaller|standardized|statistically|surrogate|take|than|time|top|two|unordered|variance|within|z_n::Goldbach Record-Ceiling Arithmetic Concentration Law (class-shuffled surrogate calibrated)",
     "prime_powers::collapse|data|defect|number|rmd|rough::alone|amplified|any|approx|arithmetic|attrition|below|beyond|big|bius|bookkeeping|bounded|buchstab|cancellations|cdot|collapse|common|composite|computed|condition|contrast|control|corr|correlation|cram|cross|cumulative|curve|defect|delta|delta_1|delta_2|density|destroys|differential|discrepancy|doubly|equation|every|exact|fail|far|fold|frac|function|generic|genuine|gives|grid|hence|identity|independent|integers|its|le2|le3|least|lfloor|lpf|mathrm|max_u|mean|measured|mid|model|must|n_1|n_2|natural|noise|non|normalized|not|null|number|observable|odd|omega|order|ordering|pairwise|pearson|phi|pred|predicts|qquad|random|raw|real|rfloor|rigidity|rmd|rough|same|sampling|scale|scales|seed|separately|separation|shows|shuffled|sieve|sieved|sum_|tested|text|than|then|there|tighter|times|two|units|universal|value|which::Rough-Number Mertens-Defect Data Collapse Law (RMD-Collapse)",
     "prime_powers::amplitude|anomalous|buchstab|defect|rmd|shape|universal::0000|1040|244|252|257|664|674|707|988|992|absolute|alone|also|amplitude|amplitudes|anomalous|approx|arose|assumed|because|behavior|both|bound|buchstab|but|calibrated|cannot|collapse|collapses|contrast|control|corr|correlation|correlations|cram|cross|data|defect|delta|diagnosis|different|discrepancy|discriminates|drifts|empirical|error|every|exactly|exponent|failed|failure|far|fitting|frac|genuine|geometry|growing|has|holds|independent|infty|initial|kappa|larger|law|live|main|mathrm|max_u|mean|model|models|must|neither|not|null|observable|one|only|order|output|pearson|perfect|phi|phi_|pred|prediction|product|profile|qquad|random|rank|raw|real|refined|remainder|reproduces|rmd|same|saving|scale|scales|second|separate|separation|shape|shows|sieve|size|smallest|sqrt|statement|structure|succeeded|systematically|term|terms|test|than|three|times|times10|trivial_null|trivially|true|two|universal|values|varepsilon|verdict|widehat|yet::Anomalous (ln N)^{5/2} Amplitude Scaling with Universal Buchstab-Defect Shape (RMD-5/2 Law)",
-    "modular_bias_mod10::antisymmetry|decay|matrix|tmad::amplification|antisymmetric|arithmetic|artefact|autocorrelation|baseline|beat|because|behaviour|c_a|cdot|chiral|chirality|constant|contrast|coprime|cram|cslr|density|deviation|directional|eigenvalue|entries|equiv|eru|excess|exists|factor|forces|genuine|has|hence|independent|largest|level|log|longrightarrow|mapsto|markov|mathbb|matrix|measure|mid|model|moreover|must|noise|not|note|null|only|orthogonal|p_n|part|pmod|produce|pure|qquad|random|rank|ratios|real|relative|residue|residues|rho|rigidity|same|scalar|scale|scales|shot|sim|slc|sqrt|stable|standard|structural|sum_|survives|symmetry|targets|there|therefore|times|tmad|top|transition|trivial|two|uniform|universal|whose|window|would::Transition-Matrix Antisymmetry Decay Law (TMAD)"
+    "modular_bias_mod10::antisymmetry|decay|matrix|tmad::amplification|antisymmetric|arithmetic|artefact|autocorrelation|baseline|beat|because|behaviour|c_a|cdot|chiral|chirality|constant|contrast|coprime|cram|cslr|density|deviation|directional|eigenvalue|entries|equiv|eru|excess|exists|factor|forces|genuine|has|hence|independent|largest|level|log|longrightarrow|mapsto|markov|mathbb|matrix|measure|mid|model|moreover|must|noise|not|note|null|only|orthogonal|p_n|part|pmod|produce|pure|qquad|random|rank|ratios|real|relative|residue|residues|rho|rigidity|same|scalar|scale|scales|shot|sim|slc|sqrt|stable|standard|structural|sum_|survives|symmetry|targets|there|therefore|times|tmad|top|transition|trivial|two|uniform|universal|whose|window|would::Transition-Matrix Antisymmetry Decay Law (TMAD)",
+    "chebyshev_race::class|four|rank|terminal|trl::100|approx|arithmetic|around|bias|big|bmod|c_1|c_3|c_5|c_7|c_a|carrying|chi|chi_|chi_8|class|classes|constant|contrast|control|cram|decay|differ|dispersed|dispersion|distribution|does|effect|equiv|even|exchangeable|explicit|f_1|follow|formula|four|frac|fraction|frozen|full|gamma_|gives|grh|here|indicator|large|limiting|mathbf|min|minimum|mod|negative|not|null|offset|one|only|order|oscillation|oscillations|pairwise|persistent|pi_1|pi_3|pi_5|pi_7|pi_a|qquad|random|rank|residue|residues|rubinstein|same|sarnak|scale|seeds|share|sqrt|square|stability|stable|strict|sum_|terminal|text|tfrac|though|through|unique|walks|way::Four-Class Terminal-Rank Law for the Mod-8 Prime Race (TRL-8)",
+    "smooth_numbers::additivity|argument|daa|dickman|divisibility|integers|joint|jpd|small::143|236|additive|admits|agreement|any|approx|argument|arithmetic|baseline|below|bijection|budget|cardinality|correction|cram|degenerate|density|dickman|discriminating|divisibility|dramatic|effect|empirical|enriched|exact|exactly|extension|f_2|f_7|f_p|frac|generic|genuine|gives|has|heuristic|ignores|integer|integers|its|joint|large|left|likewise|makes|massively|mid|naive|near|noise|non|not|note|numbers|observables|pairs|point|predicts|psi|qquad|quad|random|ratio|rho|right|saddle|scale|separation|series|shift|shifted|singular|small|smooth|snapshot|spent|subset|text|their|theta_2|theta_p|theta_q|trivially|type|which::Dickman Argument Additivity for Joint Small-Prime Divisibility of Friable Integers (DAA-JPD)",
+    "multiplicative_walk::parity|suppression|twisted::adic|applied|arithmetic|baseline|because|bius|character|chi|chi_2|close|constraint|contrast|control|cram|creating|destructive|dirichlet|effect|envelope|envelopes|euler|even|exactly|extremal|factor|forces|frac|ge1|generated|generic|has|however|indices|interference|its|lambda_|like|mertens|modulo|mu_|multiplicative|non|normalized|not|null|odd|order|ordinary|parity|principal|quad|random|ratio|relation|relative|remain|same|series|should|signs|sqrt|sum|sum_|suppresses|suppression|text|thus|twist|twisted|walk|which|without|zero|zeta::Parity-Twisted Mertens Walk Suppression Law",
+    "multiplicative_walk::amplification|dyadic|echo|parity|twisted::100|378|adic|amplification|amplified|approx|arithmetic|because|begin|bius|boxed|but|calibrate|cancel|cases|character|chi|constructive|correct|cram|data|destructive|dirichlet|dyadic|echo|end|envelope|even|every|exact|extremal|factor|falsified|frac|ge1|ge10|gives|hence|identity|index|initial|integer|interference|iterating|law|left|lfloor|max_|mechanism|modulo|multiplicative|normalized|not|null|obeys|odd|parity|produces|qquad|random|rather|relation|rfloor|right|scales|separation|sharp|splitting|sqrt|sum_|suppressed|suppression|terms|text|than|them|therefore|they|thus|true|twist|was|while::Dyadic Echo Amplification Law for the Parity-Twisted Mertens Walk",
+    "prime_constellations::correlation|divisor|drs|pair|spectrum|twin::absolute|allowance|amplitude|arithmetic|because|below|better|contrast|contributes|count|counts|cram|degree|deviance|divisor|drs|exactly|example|factor|fixed|flat|frac|free|freedom|ge5|generically|hardy|has|int_|larger|lies|like|littlewood|lower|mathfrak|mean|members|mid|mod|model|more|multiple|n_4|not|nu_p|null|number|observed|one|ordered|otherwise|overdispersion|pairs|parameter|pearson|per|poisson|prediction|prod_|prod_p|qquad|quadruplet|random|ratio|resonance|reused|s_4|separation|simeq|since|small|spearman|spectrum|structure|than|there|therefore|times|twin|whole::Twin\u2013Twin Divisor-Resonance Spectrum (TT-DRS): the (0,2,h,h+2) Pair-Correlation Law on h = 6m",
+    "zeta_harmonics::governed|gue|minimum|repulsion|rms::4677|693|approx|approximately|arithmetic|big|block|cdot|cluster|consecutive|consequently|constant|cram|exact|exp|exponent|falsifiable|fixed|frac|function|gamma_|gamma_k|giving|grows|gue|has|invariant|key|level|like|med|min|minimum|must|non|null|operatorname|poisson|propto|qquad|quadratic|r_2|random|ratio|repulsion|rescaled|s_k|satisfies|separation|sharp|shuffled|signature|sim|small|spacings|sqrt|statistic|thus|trivial|two|uncorrelated|unfolded|versus|while|zeta::GUE Repulsion-Governed Minimum-Spacing Scaling Law (RMS-Law)",
+    "zeta_harmonics::diagnosis|marginal|number|repulsion|rigidity|spectral|variance::101|3000|3247|3835|4545|5526|almost|approx|approx0|arithmetic|beta_|beyond|block|bound|boxed|but|cannot|clx|computed|construction|contrast|coordinate|correct|correlation|delta_k|density|derivation|destroyed|diagnosis|directly|distinct|documenting|dots|draws|dyson|empirical|equivalent|erred|exactly|explicitly|exponent|exposes|extreme|failures|fall|falsification|falsified|flagged|frac|gamma_j|gamma_k|gap|genuine|grows|growth|inserting|invisible|kappa|langle|law|level|linear|locally|log|long|marginal|mathrm|measured|med|medians|mehta|min|near|non|normalized|not|null|number|operatorname|order|original|output|preserves|principle|process|property|propto|quad|r_2|random|range|rangle|ratio|ratios|reason|refined|renewal|reproduces|repulsion|retained|rho|rigidity|rms|s_k|same|separate|separation|shape|sharp|shuf|shuffle|shuffled|shuffling|sigma|sigma_s|signature|sim|sizes|slope|small|softened|spacing|spacings|spectral|statistic|statistics|structurally|surmise|survival|text|tfrac13|tfrac14|therefore|these|tilde|to1|trivial|triviality|two|unachievable|unfolded|value|var|variance|void|was|weibull|which|while|wigner|without|wrong|zero|zeros|zeta::Spectral-Rigidity Number-Variance Law (SR-NV) with Marginal-Repulsion Diagnosis",
+    "goldbach_partitions::omega|orthogonality|residual::2c_2|asymptotic|bigl|bigr|c_2|conjecture_name|even|frac|goldbach|hardy|law|littlewood|log|mathematical_formulation|mid|normalized|omega|orthogonality|prod_|qquad|residual|series|singular|substack|tfrac::Goldbach Residual Omega-Orthogonality Law",
+    "prime_powers::buchstab|class|cofactor|divisible|each|factor|fraction|least|retention|second::_odd|about|among|baseline|being|big|buchstab|c_p|cancels|close|composites|contrasts|correction|counting|counts|d_p|delay|depends|divisibility|exactly|factor|factors|frac|frac1p|fraction|function|g_p|gives|here|independence|independent|integers|kept|lpf|mertens|naive|near|null|number|odd|omega|only|permuted|phi_|product|qquad|r_p|randomly|ratio|retention|rough|shuffled|small|specific|systematic|tends|term|tests|text|then|those|through|u_1|values|varepsilon_p|well|whether|while|write::Buchstab Second-Power Cofactor Retention Law (the p\u00b2-divisible fraction of each least-prime-factor class)",
+    "prime_powers::buchstab|corrected|density|finite|fraction|integrated|retention|rough|size::045|155|181|217|233|277|536|about|adds|against|also|among|applied|asymptotic|beats|before|below|big|buchstab|bug|c_p|cancels|carries|code|corrected|correction|count|counts|d_p|delay|denominator|density|diagnosis|dominates|e_naive|equals|error|every|exact|exactly|exceeds|excluded|explains|extends|factor|fail|falls|falsification|filled|fixed|fluctuation|form|frac|frac1|g_p|ge1|ge20|ge5|gives|has|ignores|inf|information|int|int_1|int_p|integer|integers|integrals|integrating|integration|keeping|known|last|law|local|lower|lowered|main|mathrm|mertens|mid|misses|model|naive|near|now|null|nulls|number|odd|omega|one|only|order|original|parts|permutes|phi_|phi_p|pointwise|predicted|produced|product|qquad|r_obs|r_p|range|rather|ratio|refined|regime|relative|replacing|reproduces|retention|rough|row|scored|set|shuffled|sign|simeq|sit|spurious|table|term|than|theorem|there|trivial|true|u_2|u_x|underestimates|using|varepsilon_p|was|well|which|while|widehat|wrong::Integrated-Buchstab Rough-Density Law for the p\u00b2-Retention Fraction (finite-size, \u03c0(p)-corrected)",
+    "gap_dynamics::admissible|amplification|class|joint|jraa::6667|a_3|a_q|admissible|amplification|approx|asymptotically|because|beyond|bmod|cannot|classes|concentrate|concretely|conditional|contrast|correlation|cram|density|dirichlet|distance|effects|entirely|equidistribute|equiv|exactly|factor|forces|frac|free|gap|gcd|hardy|has|independent|its|littlewood|locked|logic|longrightarrow|mathbb|mathcal|mid|model|next|non|null|pair|pairs|parameter|precisely|predicts|primality|produce|random|reduced|residue|satisfies|series|set|sieving|singular|successor|survives|text|times|trivial|twin|type|varphi|which|while::Joint Residue Admissible-Class Amplification Law (JRAA-\u03c6/\u03c9)",
+    "modular_bias_mod30::cram|eigenvalue|log|normalized|null|separation|stability::approx|arithmetic|baseline|below|bmod|c_1|c_7|c_k|cdot|circulant|coefficient|consecutive|constants|contrast|correction|cram|decreasing|denote|density|dots|eigenvalue|eigenvalues|empirical|entries|equiv|every|exceeds|exist|frac|genuine|hardy|hence|identically|independent|infty|lambda_0|lambda_1|lambda_7|lambda_k|littlewood|log|mathbb|mathcal|matrix|mid|modulo|modulus|moreover|nontrivial|null|only|order|p_k|prediction|predicts|produces|qquad|random|rate|ratio|ratios|real|remaining|restricted|scale|second|separation|series|signal|sim|singular|sorted|sqrt|stable|sum_g|text|tfrac18|there|times|transition|vanish|variation|which|whose|xrightarrow|yields::Log-Normalized Eigenvalue Stability with Cram\u00e9r Null Separation for Mod-30 Prime Transitions",
+    "modular_bias_mod30::cram|eigenvalue|excess|null|stability::already|approx|because|bigl|bigr|both|c_k|circulant|comparison|conditioned|consecutive|constant|converges|coprimality|corresponding|cram|cyclic|d_k|data|decay|decreasing|delta_k|density|dots|eigenvalue|eigenvalues|empirical|entries|equiv|etc|excess|flawed|group|hardy|hence|independent|initial|itself|lambda_0|lambda_1|lambda_7|lambda_k|larger|law|littlewood|log|mathbb|matrix|mid|modulo|modulus|non|nonzero|not|null|order|p_k|positive|prediction|random|raw|real|refined|remaining|satisfies|scales|show|signal|sorted|stable|systematically|text|times|transition|true|units|was|yields|zero::Excess Eigenvalue Stability of Mod-30 Prime Transitions over Cram\u00e9r Null"
   ]
 }
