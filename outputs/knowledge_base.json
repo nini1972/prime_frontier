@@ -1,31 +1,31 @@
 {
   "domains": {
     "gap_dynamics": {
-      "attempts": 83,
-      "supported": 25,
+      "attempts": 84,
+      "supported": 26,
       "falsified": 53,
       "errors": 3,
       "timeout": 0,
       "duplicates": 2,
-      "last_run": "2026-12-20 06:40:43"
+      "last_run": "2026-12-21 06:58:32"
     },
     "modular_bias_mod10": {
-      "attempts": 83,
-      "supported": 24,
+      "attempts": 84,
+      "supported": 25,
       "falsified": 54,
       "errors": 4,
       "timeout": 0,
       "duplicates": 1,
-      "last_run": "2026-12-20 06:43:05"
+      "last_run": "2026-12-21 06:50:41"
     },
     "prime_powers": {
-      "attempts": 80,
+      "attempts": 81,
       "supported": 19,
-      "falsified": 52,
+      "falsified": 53,
       "errors": 4,
       "timeout": 2,
       "duplicates": 3,
-      "last_run": "2026-12-20 06:30:49"
+      "last_run": "2026-12-21 06:46:18"
     },
     "goldbach_partitions": {
       "attempts": 85,
@@ -37,49 +37,49 @@
       "last_run": "2026-12-19 06:30:31"
     },
     "modular_bias_mod30": {
-      "attempts": 95,
-      "supported": 32,
+      "attempts": 96,
+      "supported": 33,
       "falsified": 56,
       "errors": 2,
       "timeout": 0,
       "duplicates": 5,
-      "last_run": "2026-12-20 06:56:48"
+      "last_run": "2026-12-21 06:55:59"
     },
     "zeta_harmonics": {
-      "attempts": 89,
+      "attempts": 90,
       "supported": 30,
-      "falsified": 44,
+      "falsified": 45,
       "errors": 3,
       "timeout": 4,
       "duplicates": 8,
-      "last_run": "2026-12-20 06:48:07"
+      "last_run": "2026-12-21 06:54:46"
     },
     "chebyshev_race": {
-      "attempts": 34,
+      "attempts": 35,
       "supported": 22,
-      "falsified": 12,
+      "falsified": 13,
       "errors": 0,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-20 06:53:49"
+      "last_run": "2026-12-21 06:38:10"
     },
     "prime_constellations": {
-      "attempts": 33,
-      "supported": 11,
+      "attempts": 34,
+      "supported": 12,
       "falsified": 21,
       "errors": 1,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-20 06:34:36"
+      "last_run": "2026-12-21 06:37:27"
     },
     "multiplicative_walk": {
-      "attempts": 34,
+      "attempts": 35,
       "supported": 10,
-      "falsified": 21,
+      "falsified": 22,
       "errors": 2,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-20 06:46:22"
+      "last_run": "2026-12-21 06:47:42"
     },
     "smooth_numbers": {
       "attempts": 33,
@@ -108,22 +108,46 @@
       "errors": 13
     },
     "sonnet": {
-      "attempts": 303,
-      "success": 282,
+      "attempts": 306,
+      "success": 285,
       "errors": 17
     },
     "glm": {
-      "attempts": 99,
-      "success": 95,
+      "attempts": 102,
+      "success": 98,
       "errors": 4
     },
     "deepseek": {
-      "attempts": 93,
-      "success": 93,
+      "attempts": 95,
+      "success": 95,
       "errors": 0
     }
   },
   "confirmed_laws": [
+    {
+      "id": "PRIME-CONJ-1797836312",
+      "name": "Sexy-Pair Anti-Clustering Constant (SPAC-K)",
+      "domain": "gap_dynamics",
+      "timestamp": "2026-12-21 06:58:32"
+    },
+    {
+      "id": "PRIME-CONJ-1797836159",
+      "name": "Leading-Gap Dominance Law for Mod-30 Transition Skew (Reflected-Complement Reduction)",
+      "domain": "modular_bias_mod30",
+      "timestamp": "2026-12-21 06:55:59"
+    },
+    {
+      "id": "PRIME-CONJ-1797835841",
+      "name": "\u03c7\u2084-Twisted Excess Autocorrelation Constant (\u03c7\u2084-TEAC)",
+      "domain": "modular_bias_mod10",
+      "timestamp": "2026-12-21 06:50:41"
+    },
+    {
+      "id": "PRIME-CONJ-1797835047",
+      "name": "Triplet-Coupled Skellam Suppression Law (TC-SSL) for the Cousin-minus-Twin Window Difference",
+      "domain": "prime_constellations",
+      "timestamp": "2026-12-21 06:37:27"
+    },
     {
       "id": "PRIME-CONJ-1797749808",
       "name": "Logarithmic Spectral-Entropy Separation for Mod-30 Prime Transitions: Real Primes Decay as \\(1/\\log N\\), Cram\u00e9r Null as \\(1/(\\log N)^{3/2}\\)",
@@ -1299,44 +1323,9 @@
       "name": "Asymptotic Density Bound for Goldbach Partitions",
       "domain": "goldbach_partitions",
       "timestamp": "2026-09-22 02:28:01"
-    },
-    {
-      "id": "PRIME-CONJ-1789871347",
-      "name": "Prime Residue Transition Asymmetry",
-      "domain": "modular_bias_mod10",
-      "timestamp": "2026-09-20 02:29:07"
-    },
-    {
-      "id": "PRIME-CONJ-1789871278",
-      "name": "Prime Gap Goldbach Resonance",
-      "domain": "goldbach_partitions",
-      "timestamp": "2026-09-20 02:27:58"
-    },
-    {
-      "id": "PRIME-CONJ-1789784853",
-      "name": "Harmonic Gap Resonance Conjecture",
-      "domain": "gap_dynamics",
-      "timestamp": "2026-09-19 02:27:33"
-    },
-    {
-      "id": "PRIME-CONJ-1789784825",
-      "name": "Enhanced Residue Transition Bias",
-      "domain": "modular_bias_mod10",
-      "timestamp": "2026-09-19 02:27:05"
     }
   ],
   "seen_signatures": [
-    "modular_bias_mod30::convergence|dependent|entropy|scale::alpha|amplitude|approx|asymptotic|becomes|beta|bias|bounds|but|circ|classes|computed|constant|convergence|correlation|critical|data|decreases|delta|dependent|effects|empirical|entropy|evolution|evolves|exhibit|exhibits|exponent|frac|geq|h_n|increases|infty|isolation|large|law|log|mathcal|max_|medium|min_|modular|modulated|modulo|monotonic|monotonically|more|negative|neq|observations|positive|power|predictions|range|rate|rather|refined|residual|residue|reveals|rho_|rho_s|scale|scales|sim|small|spearman|stabilization|stabilizes|state|static|strengthens|structure|text|than|times|transition|uniform|weak|weight|while::Scale-Dependent Modular Entropy Convergence Law",
-    "modular_bias_mod30::entropy|saturation::after|approaches|approx|certain|constant|convergence|converges|data|decay|delta|denote|difference|empirical|entropy|follows|frac|h_k|hypothesize|increases|infty|large|limiting|log|logarithmic|matrix|modulo|positive|saturates|scale|scales|shannon|specifically|stabilizes|successive|suggests|transition|value|zero::Modular Entropy Saturation",
-    "prime_powers::entropy|root|square::145|152|2203|2271|290|307|3541|373|424|4435|602|6258|7388|8648|923|9326|active|allowing|alpha|approx|base|because|becomes|beta|better|but|c_p|c_q|calibration|captures|composite|compounds|constant|contribute|contribution|converge|data|diagnosis|diminishing|distribution|dominance|elimination|empirical|entropy|evenly|examining|exhibits|exponent|faster|frac|gamma|geq|grows|growth|increases|increasing|indicating|initial|integer|interpretation|large|law|leq|log|log_2|logarithmic|mathcal|mid|more|normalized|not|number|physical|positive|power|proposed|range|rate|ratio|refined|residual|reveals|scales|scaling|sieve|sim|small|sqrt|states|still|sufficiently|suggests|sum_|testing|text|than|uniform|values|w_p|weight|while::Prime Power Sieve Entropy Square-Root Scaling Law",
-    "prime_powers::capacity|residual::1000|add|after|ascending|base|beyond|c_p|capacity|captures|composite|composites|decay|decays|diminishing|dominate|early|eliminated|elimination|exhibits|exist|fast|frac|fraction|geq|given|interpretation|later|law|ldots|least|left|leq|limit|log|logarithmic|logarithmically|mathcal|more|new|number|odd|order|p_1|p_2|p_i|p_m|pi_|ratio|remain|residual|returns|shrinks|sieve|sqrt|starting|sum_|text|those|total|unaccounted|work::Prime Power Sieve Residual Capacity Law",
-    "gap_dynamics::equilibrium::any|approaches|approximately|becoming|close|congruent|consecutive|consider|denote|distribution|each|equal|euler|frac|function|g_n|gap|gaps|given|grows|large|modulo|modulus|number|occurrences|p_n|phi|pmod|r_i|residue|residues|should|specifically|states|sufficiently|totient|uniform::Prime Gap Modulo Residue Equilibrium Conjecture",
-    "modular_bias_mod10::asymmetry|bimodal|cross|decay|lag::015|025|035|amplitude|anomaly|asym|asymmetry|before|behavior|beta|bimodal|captures|cdot|characteristic|consecutive|correlation|coupling|cross|data|decay|decaying|decays|delta_|distinct|does|dominant|effect|empirical|equiv|exceptional|exhibits|exp|exponential|exponentially|floor|follow|follows|frac|gaps|geq|higher|instead|interpretation|invariance|lag|lags|law|ldots|left|lemke|length|log|logarithmic|logarithmically|magnitude|mathbb|measure|memory|mid|multi|not|oliver|p_n|pattern|persistence|persistent|physical|plateau|power|psi_|quad|r_1|r_2|ratio|ratios|refined|reflecting|regime|relaxation|repulsion|residual|reveal|reveals|right|scale|scales|scaling|sign|simple|slow|soundararajan|stabilizes|structure|suggesting|tau|text|then|toward|transition|two|uniformity|versus|weaker|which::Bimodal Decay Law for Cross-Lag Prime Residue Asymmetry",
-    "prime_powers::linear|stabilization::220|252|428|443|476|488|510|804|933|950|964|alpha|approx|approximately|assumed|asymptotic|beta|c_p|cdot|coefficient|composite|composites|computing|data|decay|decreasing|diagnosis|eliminated|elimination|empirical|error|exhibits|fitting|frac|geq|given|growth|however|increasing|initial|intercept|leq|linear|log|logarithmic|new|normalized|not|number|odd|omega|pattern|predicting|range|ratio|refined|reformulate|relative|reveals|shows|sim|slope|sqrt|stability|starting|suggests|sum|sum_|theta|times|weighted::Prime Power Sieve Asymptotic Linear Stabilization Law",
-    "gap_dynamics::cram|maximal|stability::absolute|after|among|approach|approx|behavior|but|constant|controlled|converge|cram|decreasing|denote|deviations|distinct|distribution|don|events|exhibit|extremal|fluctuate|frac|g_1|g_2|g_n|gap|gaps|hypothesis|intuition|large|left|leq|limiting|logarithmic|logarithmically|manner|maximal|next|normalized|our|p_1|p_2|p_n|physical|posits|progress|ratio|ratios|records|refinement|reflecting|reflects|regime|represent|right|scale|should|shrinking|specifically|stability|successive|sufficiently|suggests|tail|then|through|underlying|variance|wildly::Maximal Gap Cram\u00e9r Stability Conjecture",
-    "modular_bias_mod10::entropy|saturation::approx|behavior|but|capture|constant|converges|data|delta|denote|denoted|difference|distribution|does|empirical|entropy|hypothesize|increase|increases|log_2|logarithmically|matrix|modulo|not|observe|observed|rather|refine|refined|residue|saturates|specifically|sum_|text|therefore|transition|uniform|value::Prime Residue Transition Entropy Saturation",
-    "prime_powers::dimension|fractal|growth::202|627|approach|approaches|approx|asymptotic|before|below|bound|but|calibration|cdot|consecutive|convergence|d_f|decades|dimension|does|empirical|estimate|evidence|exhibits|fixed|frac|fractal|growth|interval|law|left|leq|linear|local|log|log_|logarithmic|monotonic|n_1|n_2|not|p_i|power|predictions|quad|quantitative|rate|rather|refined|reveals|right|satisfies|scales|scaling|sequence|sieve|sigma|sigma_|slope|sqrt|stabilize|sum_|systematic|t_m|test|tested|text|topological|total|toward|transition|variance|yields::Prime Sieve Transition Fractal Dimension Asymptotic Growth Law",
-    "gap_dynamics::gap|law|modulo|power|transition::10000|100000|101|103|1991|3447|50000|567|699|alpha|appears|approach|approx|assume|average|based|beta|but|calculating|can|cdot|compute|constant|context|count|d_1|d_2|d_3|d_i|data|deviation|does|empirical|estimate|evaluate|expected|exponent|fit|fitting|follow|frac|given|grows|hypothesize|instead|law|linear|log|logarithmic|maximum|meaningful|n_1|n_2|n_3|n_i|need|negative|not|number|our|physically|points|positive|power|regression|remain|respect|scale|sim|simpler|slope|small|specifically|suggests|sum|thus|transition|uniform|use|using|values|which::Prime Gap Modulo 30 Transition Power Law",
     "zeta_harmonics::anti|correlation|cumulative|density|deviation|oscillation::amplification|anti|approx|approximately|asymptotic|because|behavior|bound|c_n|captures|cluster|compression|consistently|constant|convergence|converging|correlation|coupled|coupling|cumulative|d_n|deep|deficits|denote|density|deviation|diagnosis|distribution|empirical|exhibits|exists|failed|frac|gamma_|gamma_k|gamma_n|imaginary|increases|initial|interpretation|interval|invariant|irregularity|lambda|left|leq|log|logarithmically|mean|measure|more|negative|non|not|observed|omega|oscillation|oscillations|parts|physical|positive|ratio|reciprocal|refined|reflecting|relationship|remarkably|reveals|riemann|right|scale|scales|spacing|spectral|sqrt|stable|suggests|sum_|systematically|than|their|there|through|tightening|tightly|trivial|universal|zero|zeros|zeta::Zeta Zero Cumulative Deviation and Prime Density Oscillation Anti-Correlation Law",
     "zeta_harmonics::inverse|saturation|spectral::047|accounts|alpha|approx|asymptotic|asymptotically|bar|beta|captures|cdot|clustering|consistent|constant|constellation|correction|corrections|corresponds|coupling|critical|data|decay|delta|density|dev|disorder|effects|empirical|error|exhibits|exponent|factor|failed|finite|frac|framework|gamma_k|gamma_n|gap|genuine|grows|higher|indicates|indicating|initial|interpretation|inverse|inversely|justification|law|left|leq|lfloor|log|logarithmic|logarithmically|low|mathbb|mathcal|mean|measure|noise|normalized|number|obey|original|overestimated|p_n|physical|preserving|proportional|rather|ratio|refined|regularity|relationship|remarkable|reveals|rfloor|right|rigidity|root|sample|saturation|scaling|shows|size|slightly|slower|spacing|spectral|square|stability|statistical|std|sub|suggesting|suggests|sum_|super|systematically|term|terms|text|than|theorem|theoretic|theoretical|three|tighter|true|unity|universal|value|values|vanish|variance|was|ways|which|works|zero|zeros|zeta::Zeta-Prime Spectral-Constellation Inverse Scaling Law with Asymptotic Saturation",
     "goldbach_partitions::enhanced::account|accounts|additional|approx|approximation|behavior|better|captured|captures|constant|cos|data|determined|deviation|different|empirical|fit|form|frac|function|functional|gamma_j|goldbach|harmonic|helps|imaginary|incorporating|initial|introduced|left|more|non|not|number|observed|partitions|parts|refine|refined|resonance|riemann|right|scales|sophisticated|sqrt|sum_|term|trivial|w_j|was|weights|zeros|zeta::Enhanced Goldbach Partition Resonance",
@@ -1925,6 +1914,17 @@
     "chebyshev_race::bias|cgf|constant|drift|freezing|gaussian|normalized::approx|arithmetic|assigned|bias|bigl|bigr|cgf|class|coming|computed|constant|control|cram|delta|density|deterministic|distribution|drift|empirical|every|fluctuation|frac|freezes|gamma|gaussian|genuinely|give|governed|grh|growing|have|hold|identical|invariant|kappa_8|langle|law|log|mathrm|mod|mu_|must|naive|near|noise|non|normalized|null|positive|pure|qquad|random|rangle|real|res|residue|residues|rubinstein|sarnak|scale|scales|separates|separation|series|sigma|sim|singular|skew|sqrt|square|statistic|sum|sum_|text|uniformly|variance|walk|which|whose|would|zero::Constant-Drift Gaussian Freezing Law for the Normalized Chebyshev Bias (CGF-8)",
     "chebyshev_race::bias|delocalization|dichotomy|fdd|freezing::061|088|169|1724|207|242|285|286|318|342|401|409|above|accidentally|among|anywhere|approx|arithmetic|assumed|asymp|average|averages|averaging|bar|beats|because|bias|big|both|bound|bump|but|can|cause|cdot|cdot10|centered|centering|concentrated|condition|constant|contrast|correct|correlated|correlation|cram|cross|d_p|decaying|decays|delocalization|delocalized|delta|delta_|deviation|diagnosis|dots|downward|drift|drifts|envelope|envelopes|every|excess|fact|failed|falsifiable|fdd|field|flipping|fluctuation|frac|freezing|frozen|ge0|ge10|ge3|genuine|geq|giving|growing|has|including|increment|initial|intermediate|kappa_8|land|lands|langle|large|law|laws|le0|length|log|lower|makes|mathrm|max|mean|min|mis|misspecification|mp1|mu_|never|normalization|not|null|obs|observed|occur|one|operatorname|our|out|per|pinned|pm0|pooled|positive|predicted|qquad|quad|race|ranged|rangle_|ratio|real|realizations|recalibrated|refined|rejection|replaces|replica|replicas|rightarrow|sample|satisfies|satisfy|scale|scales|seed|seeded|seeds|self|separation|sigma|sigma_|sign|signature|signs|simultaneously|single|six|skew|small|specified|spread|spurious|sqrt|standard|statistic|std|strictly|sum|suppression|text|tfrac12|therefore|these|to1|transient|trivial|trivial_null|var|variance|violating|was|were|whereas|which|while|wide|window|wrong|zero::Freezing\u2013Delocalization Dichotomy for the Mod-8 Chebyshev Bias (FDD-8)",
     "modular_bias_mod30::collapse|cram|decay|entropy|logarithmic|null|separation|spectral::collapse|conjecture_name|consecutive|cram|decay|entries|entropy|equiv|frac|law|logarithmic|mathbb|mathematical_formulation|matrix|mod|modulo|null|pmod|power|r_i|r_j|restricted|row|separation|spectral|stochastic|times|transition|transitions::Spectral-Entropy Collapse Law for Mod-30 Prime Transitions: Logarithmic Power-Law Decay with Cram\u00e9r Null Separation",
-    "modular_bias_mod30::cram|decay|entropy|log|logarithmic|null|real|separation|spectral::073|526|actual|alpha|approx|artifact|calibrated|consecutive|constant|contrast|control|cram|data|decays|empirical|entropy|exponent|factor|faster|fixed|frac|growing|grows|initial|instead|its|law|left|like|local|log|logarithmic|mathbb|matrix|merely|modulo|multiplicative|narrow|not|null|power|qquad|random|range|ratio|real|reject|right|row|scale|separates|sigma_i|sigma_j|sim|singular|slowly|spec|spectral|sqrt|stochastic|sum_|sum_j|therefore|times|transition|trivial|values|was|whereas|write::Logarithmic Spectral-Entropy Separation for Mod-30 Prime Transitions: Real Primes Decay as \\(1/\\log N\\), Cram\u00e9r Null as "
+    "modular_bias_mod30::cram|decay|entropy|log|logarithmic|null|real|separation|spectral::073|526|actual|alpha|approx|artifact|calibrated|consecutive|constant|contrast|control|cram|data|decays|empirical|entropy|exponent|factor|faster|fixed|frac|growing|grows|initial|instead|its|law|left|like|local|log|logarithmic|mathbb|matrix|merely|modulo|multiplicative|narrow|not|null|power|qquad|random|range|ratio|real|reject|right|row|scale|separates|sigma_i|sigma_j|sim|singular|slowly|spec|spectral|sqrt|stochastic|sum_|sum_j|therefore|times|transition|trivial|values|was|whereas|write::Logarithmic Spectral-Entropy Separation for Mod-30 Prime Transitions: Real Primes Decay as \\(1/\\log N\\), Cram\u00e9r Null as ",
+    "prime_constellations::coupled|cousin|difference|minus|skellam|ssl|suppression|triplet|twin|window::026|046|2c_2|2j_3|3203|8582|also|approx|baselines|bigl|bigr|c_w|cancels|cdot|check|claim|control|controlled|counts|coupling|cousin|cousins|cram|cross|d_w|delta_w|densities|density|dispersion|equal|events|exactly|factor|four|frac|free|gives|hardy|here|identity|ind|independent|index|inside|int_|integer|its|j_2|j_3|j_k|kappa|kappa_|killed|ldots|length|likewise|littlewood|mathbb|mathfrak|mathrm|measured|mod|model|non|offsets|order|overlap|overlapping|own|pair|pairs|plus|poisson|predicts|pure|put|qquad|ratio|real|rho|s_2|s_3|s_4|same|series|set|share|shared|shifts|singular|skellam|small|strongly|structural|sum_|sum_w|suppression|t_w|take|tested|text|tfrac|then|too|trend|triple|triples|tuple|twin|twins|var|version|which|window|windows|write::Triplet-Coupled Skellam Suppression Law (TC-SSL) for the Cousin-minus-Twin Window Difference",
+    "chebyshev_race::bias|confinement|lead|log|normalized|slc|sticky::9995|also|anti|approx|arithmetic|assignment|baseline|bias|bounds|but|cdot10|change|character|chebyshev|class|collapses|computed|confined|constant|control|counts|cram|delta|density|dirichlet|drift|each|every|fair|fluctuation|frac|give|grh|identical|infty|langle|law|log|logarithmic|mathrm|mean|mimicking|mod|mu_|must|noise|non|normalized|not|null|observable|odd|only|oscillatory|pass|passes|pm1|positive|predicts|process|qquad|quad|random|rangle_|real|residue|rubinstein|sampled|sarnak|scale|separation|sequence|shift|side|sigma|sign|sim|sqrt|square|std|strictly|sum|symmetric|term|terms|text|them|trivial|trivial_null|triviality|walk|weak|zero::Sticky-Lead Confinement of the Log-Normalized Mod-8 Bias (SLC-8)",
+    "chebyshev_race::confinement|invariant|log|scale|signal|silc::024|999|9998|approx|arithmetic|asymp|bias|boxed|but|cdot|cdot10|character|chi_|collapsing|confinement|consistent|constants|contrast|controls|correct|cram|delta|dependent|diagnosis|discarded|discriminator|does|drift|every|exceeds|exist|failed|fair|falsification|fluctuations|gap|grow|growth|has|infty|invariant|its|langle|law|lead|log|mean|mu_|never|noise|not|null|observable|operatorname|order|permuted|pr_|qquad|quad|quantity|random|randomly|rangle|ratio|real|refined|residue|residues|sampled|scale|seed|sep|separation|separator|sharp|shuffled|side|sigma|sigma_|signal|slc|sometimes|spread|sqrt|statistic|std|sticky|structure|sum|sum_|symmetric|synthetic|test|tested|text|there|tight|true|unbounded|variable|variance|versus|violated|walk|was|what|wild::Scale-Invariant Log-Confinement of the Prime-Race Signal (SILC-8)",
+    "prime_powers::deficit|hooley|poissonian|product|rigidity|sub|survivors::above|absolute|after|analytically|approx0|approx1|asymp|baselines|bern|bernoulli|beta|c_p|calibrated|calibration|cdot|class|computed|consecutive|consequences|constant|constants|cram|cyclic|decreases|deficit|density|elements|eratosthenes|error|every|far|finite|fit|fitted|follow|frac|g_i|gap|gaps|gcd|ge10|geometric|geometry|govern|have|hooley|independent|infty|interval|law|linear|local|longleftrightarrow|lpf|mathbb|mathcal|mean|mod|model|moment|monotonically|more|much|normalized|null|out|parameter|power|predicts|prod_|qquad|quad|r_z|random|real|rho|rigid|same|sample|second|seen|set|showed|sieve|simulation|stays|struck|subset|survivors|than|there|these|three|two|type|values|were|which|within|would::Sub-Poissonian Rigidity Law for Gaps of Sieve Survivors (Hooley-Deficit Power Law in the Mertens Product)",
+    "multiplicative_walk::dominance|envelope|extremal|lose|lya|negative|nulls|one|persistent|sided|symmetric|versus::100|33022|anti|approx|approximately|arithmetic|artifact|asserts|asymmetry|band|baseline|big|bounds|but|cdot10|centered|computed|contrast|control|cram|cramer_mobius_liouville|depth|distributed|dominance|dominate|e_l|empirical|every|exactly|exceed|excursion|excursions|expected|extremal|fails|free|function|generating|generic|has|identical|identically|inequality|its|lambda|law|liouville|lose|lya|magnitude|main|max|max_|may|merely|mertens|min|min_|multiplicative|negative|never|normalized|not|null|one|ones|pair|parity|pass|persistent|pole|positive|prompt|qquad|quantitative|rademacher|random|raw|require|rho|s_l|s_m|same|satisfy|scale|scales|seeds|separation|shows|sided|sidedly|sidedness|signature|signed|snapshot|specific|spectrum|sqrt|statistic|sum_|symmetric|symmetry|synthetic|term|text|tfrac|trivial_null|triviality|twisted|type|walk|weighted|wide|zero|zeta::Liouville One-Sided Extremal Envelope (LOSE) Law \u2014 Persistent Negative Extremal Dominance of the P\u00f3lya Walk versus Symme",
+    "multiplicative_walk::ceiling|collapse|envelope|lya|pcc|positive|vanishing::0003|0006|0010|0018|0032|005|100|2488|2773|300|5389|above|absent|absolute|approx|arithmetic|asserts|asymmetry|balance|band|because|big|bounded|but|cdot|ceiling|collapse|confined|confinement|conflates|constant|counter|cram|diffuses|diffusion|directional|directionality|dominated|empirical|envelope|envelopes|evidence|excursion|factor|failed|fixed|flipped|frac|free|full|generic|genuine|grows|has|height|immediately|invariant|invisible|its|law|lose|lya|magnitude|max|max_|maximum|meaning|meaningless|meanwhile|merely|min|min_|model|most|multiplicative|near|negative|never|not|null|observed|one|orders|oscillates|pcc|permits|pinned|pins|pole|positive|produced|qquad|quad|random|refined|rejected|relaxing|reproduces|reveals|running|s_l|satisfies|scale|seeds|side|sided|sign|signal|signature|signed|sim|spectrum|spread|sqrt|starts|statistic|stays|sum|symmetrically|text|tfrac|three|threshold|toward|true|two|type|variance|violating|walk|which|while|whose|zeta::Positive-Ceiling Collapse (PCC) Law \u2014 Vanishing Positive Envelope of the P\u00f3lya\u2013Liouville Walk",
+    "modular_bias_mod10::autocorrelation|consecutive|lock|tcpal|twisted::approx|arithmetic|artifact|ast|autocorrelation|bar|baseline|big|boxed|cdot|character|chi|chi_0|chi_4|consecutive|const|constant|contrast|control|cram|decays|delta_|density|effect|equiv|every|exact|expansion|generic|gives|hence|invariant|lag|law|leading|lemke|lifted|longrightarrow|loo|mathbb|matrix|mid|mod|neq|noise|non|not|null|oliver|onto|order|orthogonality|p_n|projecting|projection|quad|quadratic|random|real|row|sampling|satisfies|scale|series|singular|soundararajan|sqrt|strictly|sum_|sum_a|sum_b|text|tfrac|tfrac14|times|transition|twisted|uniform|unique|using|varphi|which|while|yields|zero::\u03c7\u2084-Twisted Consecutive-Prime Autocorrelation Lock (\u03c7\u2084-TCPAL)",
+    "modular_bias_mod10::autocorrelation|constant|excess|teac|twisted::additional|already|also|approx|ast|autocorrelation|baseline|because|big|carries|carry|character|chi_4|consecutive|constant|correct|cram|delta|distribution|equivalently|excess|exhibits|frac|give|initial|invariant|its|lag|lifted|locks|longrightarrow|mathbb|mod|neq|neq0|non|not|null|p_n|quad|quadratic|ratio|real|rejected|residue|scale|signal|significant|statistically|text|thus|trivial|twisted|whereas|zero::\u03c7\u2084-Twisted Excess Autocorrelation Constant (\u03c7\u2084-TEAC)",
+    "zeta_harmonics::cell|cue|deficit|fraction|gluco|gram|lattice|occupancy|pairing|rule|single|unit::368|_3000|behaves|below|bounded|built|but|c_m|c_n|carries|cell|cells|compensation|contrasts|cue|defined|density|doubly|eigenphase|empty|every|exactly|exceeds|f_n|fixed|fluctuations|forces|fraction|function|g_n|gram|gue|haar|has|have|height|here|integer|lattice|law|least|like|lim_|locking|marginal|matches|meaning|not|null|occupancy|occupied|offset|p_pair|pairing|part|partial|phase|points|poisson|process|random|randomly|reason|renewal|riemann|rigidity|rosser|same|se_block|shuffled|siegel|single|spacing|spacings|sums|then|theta|tiling|type|unfolded|unit|value|var|variable|which|window|within|x_k|zeros|zeta::Gram-Lattice Unit-Cell Occupancy Law (GLUCO): CUE Single-Occupancy Fraction and Zero-Deficit Pairing Rule",
+    "modular_bias_mod30::complement|dominance|leading|reduction|reflected|skew::100|30m|almost|arithmetic|because|behaves|big|c_k|can|carries|cdot|claim|complement|control|count|cram|decay|delta_2|delta_k|density|directed|dominance|each|effect|entire|entirely|equiv|exceeding|excess|frac|furthermore|gap|gaps|ge1|geometric|identically|its|leading|log|mathcal|matrix|mod|n_h|n_k|never|noise|not|null|observable|only|pairs|pmod|positive|qquad|random|real|realized|reduced|reflected|requires|residue|residues|reverse|rho_k|same|satisfies|series|shadow|shuffled|sigma_k|signal|sim|singular|skew|small|spectrum|sqrt|substack|sum_|tail|term|text|transition|while::Leading-Gap Dominance Law for Mod-30 Transition Skew (Reflected-Complement Reduction)",
+    "gap_dynamics::anti|clustering|constant|pair|sexy|spac::anti|clustering|conjecture_name|constant|correlation|frac|frequency|g_i|gap|mathematical_formulation|p_6|p_i|pair|qquad|ratio|sexy|spac::Sexy-Pair Anti-Clustering Constant (SPAC-K)"
   ]
 }
