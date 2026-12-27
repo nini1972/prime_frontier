@@ -279,6 +279,61 @@ else:
     assert res["verdict"] == "EMPIRICALLY SUPPORTED", f"Expected njit + cramer_mobius_liouville script to pass, got: {res}"
 
 
+def test_agent_world_fatal_api_error_aborts_and_fails():
+    from models import agent_world
+
+    orig_key = agent_world.load_api_key
+    orig_cycle = agent_world.run_hypothesis_cycle
+    calls = 0
+
+    try:
+        # Case A: fatal HTTP 403 on live key -> early abort
+        agent_world.load_api_key = lambda: "sk-test"
+
+        def fake_403(**kwargs):
+            nonlocal calls
+            calls += 1
+            return {"success": False, "error": "HTTP 403: Key limit exceeded"}
+
+        agent_world.run_hypothesis_cycle = fake_403
+        res_a = agent_world.run_world(cycles=5, sleep_s=0, model_aliases=["sonnet"])
+        assert calls == 1, f"Expected early abort after 1 cycle, got {calls}"
+        assert res_a["produced"] == 0, res_a
+        assert "HTTP 403" in (res_a["fatal_error"] or ""), res_a
+        assert res_a["dry_run"] is False, res_a
+
+        # Case B: live success -> runs all requested cycles
+        calls = 0
+
+        def fake_ok(**kwargs):
+            nonlocal calls
+            calls += 1
+            return {"success": True, "name": "Demo Law", "verdict": "EMPIRICALLY SUPPORTED"}
+
+        agent_world.run_hypothesis_cycle = fake_ok
+        res_b = agent_world.run_world(cycles=2, sleep_s=0, model_aliases=["sonnet"])
+        assert calls == 2, f"Expected 2 cycles, got {calls}"
+        assert res_b["produced"] == 2, res_b
+        assert res_b["fatal_error"] is None, res_b
+
+        # Case C: dry run (no API key) -> dry_run=True, fatal_error=None
+        calls = 0
+        agent_world.load_api_key = lambda: ""
+
+        def fake_no_key(**kwargs):
+            nonlocal calls
+            calls += 1
+            return {"success": False, "error": "OPENROUTER_API_KEY not found"}
+
+        agent_world.run_hypothesis_cycle = fake_no_key
+        res_c = agent_world.run_world(cycles=2, sleep_s=0, model_aliases=["sonnet"])
+        assert res_c["dry_run"] is True, res_c
+        assert res_c["fatal_error"] is None, res_c
+    finally:
+        agent_world.load_api_key = orig_key
+        agent_world.run_hypothesis_cycle = orig_cycle
+
+
 if __name__ == "__main__":
     print("Running Prime Frontier Research Pipeline regression suite...")
     test_verdict_shadowing_fixed()
@@ -290,4 +345,5 @@ if __name__ == "__main__":
     test_sandbox_blocks_secrets_network_and_slow_zetazero()
     test_reasoning_exhaustion_never_leaks_raw_cot_stub()
     test_cramer_multiplicative_and_timeout_repair()
-    print("All 9 pipeline & security regression test groups passed!")
+    test_agent_world_fatal_api_error_aborts_and_fails()
+    print("All 10 pipeline & security regression test groups passed!")

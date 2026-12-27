@@ -30,6 +30,23 @@ from models.math_researcher import run_hypothesis_cycle
 from models.llm_client import load_api_key
 
 
+_FATAL_API_ERROR_MARKERS = (
+    "http 401",
+    "http 402",
+    "http 403",
+    "key limit exceeded",
+    "insufficient credits",
+    "invalid api key",
+    "unauthorized",
+)
+
+
+def _is_fatal_api_error(error_msg: str) -> bool:
+    """Return True if an API error indicates an auth, quota, or billing failure that will repeat."""
+    text = str(error_msg or "").lower()
+    return any(marker in text for marker in _FATAL_API_ERROR_MARKERS)
+
+
 def run_world(
     cycles: int,
     sleep_s: float,
@@ -37,8 +54,9 @@ def run_world(
     domain_id=None,
     max_repairs: int = 2,
     temperature: float = 0.55,
-) -> None:
-    if not load_api_key():
+) -> dict:
+    has_api_key = bool(load_api_key())
+    if not has_api_key:
         print("=" * 72)
         print("PRIME FRONTIER AGENT WORLD -- DRY RUN (no OPENROUTER_API_KEY set)")
         print("Domain rotation and knowledge-base bookkeeping will still run each")
@@ -55,6 +73,9 @@ def run_world(
     print(f"[world] Speculation Temperature set to: {temperature}")
 
     completed = 0
+    produced = 0
+    failed = 0
+    fatal_error = None
     visited_in_batch = []
     try:
         for i in range(1, cycles + 1):
@@ -77,14 +98,24 @@ def run_world(
                 )
             except Exception as e:
                 print(f"[world] Cycle {i} crashed unexpectedly: {e}")
-                rec = None
+                rec = {"success": False, "error": str(e)}
 
             state = kb.load_state()
             completed += 1
             if rec and rec.get("success", True) is not False:
+                produced += 1
                 print(f"[world] -> {rec.get('name')}: {rec.get('verdict')}")
-            elif rec:
-                print(f"[world] -> cycle did not produce a conjecture: {rec.get('error')}")
+            else:
+                failed += 1
+                err_text = str((rec or {}).get("error") or "")
+                print(f"[world] -> cycle did not produce a conjecture: {err_text}")
+                if has_api_key and _is_fatal_api_error(err_text):
+                    fatal_error = err_text
+                    print(
+                        f"::error::Prime Frontier fatal API error on cycle {i}/{cycles} "
+                        f"— aborting remaining cycles: {err_text}"
+                    )
+                    break
 
             if i < cycles and sleep_s > 0:
                 time.sleep(sleep_s)
@@ -103,6 +134,14 @@ def run_world(
     print(f"  {'TOTAL':24s} {summary['totals']}")
     print(f"[world] Confirmed laws so far: {summary['confirmed_laws_count']}")
 
+    return {
+        "completed": completed,
+        "produced": produced,
+        "failed": failed,
+        "fatal_error": fatal_error,
+        "dry_run": not has_api_key,
+    }
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Prime Frontier autonomous agent world orchestrator")
@@ -119,7 +158,7 @@ def main() -> None:
     parser.add_argument("--temperature", type=float, default=0.55, help="Sampling temperature (default: 0.55)")
     args = parser.parse_args()
 
-    run_world(
+    result = run_world(
         cycles=args.cycles,
         sleep_s=args.sleep,
         model_aliases=[m.strip() for m in args.models.split(",") if m.strip()],
@@ -127,6 +166,20 @@ def main() -> None:
         max_repairs=args.max_repairs,
         temperature=args.temperature,
     )
+
+    if not result["dry_run"]:
+        if result["fatal_error"]:
+            print(
+                f"[world] Exiting non-zero due to fatal API error after {result['completed']}/{args.cycles} "
+                f"cycle(s) ({result['produced']} produced, {result['failed']} failed)."
+            )
+            sys.exit(1)
+        if args.cycles > 0 and result["produced"] == 0:
+            print(
+                f"::error::Prime Frontier produced 0 conjectures across {args.cycles} live cycles "
+                f"({result['failed']} failed)."
+            )
+            sys.exit(1)
 
 
 if __name__ == "__main__":
