@@ -1,13 +1,13 @@
 {
   "domains": {
     "gap_dynamics": {
-      "attempts": 89,
-      "supported": 29,
+      "attempts": 90,
+      "supported": 30,
       "falsified": 55,
       "errors": 3,
       "timeout": 0,
       "duplicates": 2,
-      "last_run": "2026-12-28 06:49:49"
+      "last_run": "2026-12-29 06:29:25"
     },
     "modular_bias_mod10": {
       "attempts": 91,
@@ -19,76 +19,76 @@
       "last_run": "2026-12-28 06:56:22"
     },
     "prime_powers": {
-      "attempts": 88,
-      "supported": 22,
+      "attempts": 89,
+      "supported": 23,
       "falsified": 57,
       "errors": 4,
       "timeout": 2,
       "duplicates": 3,
-      "last_run": "2026-12-28 06:39:49"
+      "last_run": "2026-12-29 06:43:05"
     },
     "goldbach_partitions": {
-      "attempts": 91,
+      "attempts": 92,
       "supported": 33,
-      "falsified": 49,
+      "falsified": 50,
       "errors": 2,
       "timeout": 2,
       "duplicates": 5,
-      "last_run": "2026-12-28 06:52:56"
+      "last_run": "2026-12-29 07:06:39"
     },
     "modular_bias_mod30": {
-      "attempts": 100,
+      "attempts": 101,
       "supported": 35,
-      "falsified": 58,
+      "falsified": 59,
       "errors": 2,
       "timeout": 0,
       "duplicates": 5,
-      "last_run": "2026-12-28 07:06:55"
+      "last_run": "2026-12-29 06:47:51"
     },
     "zeta_harmonics": {
-      "attempts": 97,
-      "supported": 31,
+      "attempts": 98,
+      "supported": 32,
       "falsified": 51,
       "errors": 3,
       "timeout": 4,
       "duplicates": 8,
-      "last_run": "2026-12-28 07:02:55"
+      "last_run": "2026-12-29 07:00:02"
     },
     "chebyshev_race": {
-      "attempts": 42,
-      "supported": 25,
+      "attempts": 43,
+      "supported": 26,
       "falsified": 17,
       "errors": 0,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-28 06:41:37"
+      "last_run": "2026-12-29 06:53:52"
     },
     "prime_constellations": {
-      "attempts": 41,
+      "attempts": 42,
       "supported": 15,
-      "falsified": 25,
+      "falsified": 26,
       "errors": 1,
       "timeout": 0,
       "duplicates": 0,
-      "last_run": "2026-12-28 06:44:36"
+      "last_run": "2026-12-29 06:30:56"
     },
     "multiplicative_walk": {
-      "attempts": 41,
+      "attempts": 42,
       "supported": 12,
-      "falsified": 26,
+      "falsified": 27,
       "errors": 2,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-27 11:19:40"
+      "last_run": "2026-12-29 07:02:29"
     },
     "smooth_numbers": {
-      "attempts": 40,
+      "attempts": 41,
       "supported": 17,
-      "falsified": 22,
+      "falsified": 23,
       "errors": 0,
       "timeout": 1,
       "duplicates": 0,
-      "last_run": "2026-12-28 06:59:24"
+      "last_run": "2026-12-29 06:35:43"
     }
   },
   "models": {
@@ -108,22 +108,46 @@
       "errors": 13
     },
     "sonnet": {
-      "attempts": 327,
-      "success": 306,
+      "attempts": 330,
+      "success": 309,
       "errors": 17
     },
     "glm": {
-      "attempts": 123,
-      "success": 119,
+      "attempts": 126,
+      "success": 122,
       "errors": 4
     },
     "deepseek": {
-      "attempts": 116,
-      "success": 116,
+      "attempts": 119,
+      "success": 119,
       "errors": 0
     }
   },
   "confirmed_laws": [
+    {
+      "id": "PRIME-CONJ-1798527602",
+      "name": "Window-Resolved Diagonal Tail Law with a Pair-Kernel Fluctuation Band (WR-TV-TER)",
+      "domain": "zeta_harmonics",
+      "timestamp": "2026-12-29 07:00:02"
+    },
+    {
+      "id": "PRIME-CONJ-1798527232",
+      "name": "Stable Bias Plateau Law for the Mod-12 Chebyshev Race (SBP-12)",
+      "domain": "chebyshev_race",
+      "timestamp": "2026-12-29 06:53:52"
+    },
+    {
+      "id": "PRIME-CONJ-1798526585",
+      "name": "Periodic-Rigidity and Ces\u00e0ro-Mean Law for Dirichlet Characters on Least-Prime-Factor Classes, with a \u221aN Null-Separation Exponent",
+      "domain": "prime_powers",
+      "timestamp": "2026-12-29 06:43:05"
+    },
+    {
+      "id": "PRIME-CONJ-1798525765",
+      "name": "Sieve-Aware Hardy\u2013Littlewood Law: the Cram\u00e9r control carries a flat 2-adic singular series, and only primes carry the arithmetic S(d)",
+      "domain": "gap_dynamics",
+      "timestamp": "2026-12-29 06:29:25"
+    },
     {
       "id": "PRIME-CONJ-1798441615",
       "name": "Sexy-over-Twin Gap-Class Mass Inversion Law with Cram\u00e9r Sign Reversal",
@@ -1299,50 +1323,9 @@
       "name": "Harmonic Gap-Residue Resonance Conjecture",
       "domain": "modular_bias_mod10",
       "timestamp": "2026-10-15 02:27:28"
-    },
-    {
-      "id": "PRIME-CONJ-1792031232",
-      "name": "Riemann Zero Spacing and Prime Gaps Correlation",
-      "domain": "zeta_harmonics",
-      "timestamp": "2026-10-15 02:27:12"
-    },
-    {
-      "id": "PRIME-CONJ-1792031185",
-      "name": "Prime Power Density Conjecture",
-      "domain": "prime_powers",
-      "timestamp": "2026-10-15 02:26:25"
-    },
-    {
-      "id": "PRIME-CONJ-1791944778",
-      "name": "Zeta-Prime Gap Resonance Conjecture",
-      "domain": "zeta_harmonics",
-      "timestamp": "2026-10-14 02:26:18"
-    },
-    {
-      "id": "PRIME-CONJ-1791859242",
-      "name": "Sexy Prime Dominance Conjecture",
-      "domain": "gap_dynamics",
-      "timestamp": "2026-10-13 02:40:42"
     }
   ],
   "seen_signatures": [
-    "prime_powers::autocorrelation|residual::any|autocorr|autocorrelation|characteristic|consistent|constant|decay|depends|ell|exhibits|exponentially|geq|its|lag|lambda_p|left|leq|modulo|pattern|powers|rate|residues|right|should|specifically|states|text::Prime Power Sieve Residual Autocorrelation Law",
-    "zeta_harmonics::decay|density|logarithmic|regularity|triplet::1000|adaptive|alpha|approx|asymptotic|behavior|bound|calibration|cdot|clear|coupling|data|decay|delta_|delta_k|denote|dependent|drastically|empirical|equivalently|exhibits|floor|formulation|frac|gamma_|gamma_k|gamma_n|index|initial|instead|key|large|law|left|leq|lfloor|log|logarithmic|magnitude|monotonic|non|normalized|observations|observed|oscillatory|particularly|phase|power|prevents|r_n|refined|regularity|reveals|rfloor|rho_3|riemann|right|rightarrow|scale|scales|scaling|shifted|show|sigma_n|sin|small|spacing|std|strength|sum_|t_3|text|theta|triplets|trivial|underestimated|values|vanishing|yields|zeros|zeta::Zeta Spacing Regularity and Prime Triplet Density Logarithmic Scaling Law with Asymptotic Decay",
-    "gap_dynamics::entropy::approx|calibrate|constant|data|empirical|entropy|frac|gaps|geq|h_n|log_2|matrix|modulo|residues|satisfy|should|transition|using|will::Prime Gap Modulo 30 Transition Entropy Law (Refined)",
-    "modular_bias_mod10::bilinear|correlation|cross|decay|lag|modulation::028|097|adjacent|autocorrelation|bilinear|bmod|capturing|cdot|characteristic|constant|corrected|correlation|correlations|coupling|creates|cross|decay|distinct|due|effect|ell_1|ell_2|excess|faster|frac|function|g_n|gap|gaps|heterogeneity|how|hypothesis|indicator|initial|interplay|invariant|joint|lag|lags|langle|log|logarithmically|mathbb|mathcal|max|mean|measures|mechanism|memory|modulates|modulator|modulo|multi|normalized|omega|p_n|persistence|profile|r_n|range|rangle|ratio|rebound|recovery|reflecting|repulsion|residue|short|should|sqrt|stabilize|structure|sum|sum_|than|two|universal|weaker|weighted::Cross-Lag Residue Correlation Decay with Bilinear Gap Modulation",
-    "goldbach_partitions::compression|dependent|duality|entropy|scale::1000|5000|absolute|alpha|approximately|because|beta_1|beta_2|bilinear|but|c_w|captures|cdot|coefficients|compression|conflates|contributions|data|decreases|dependent|drift|effects|empirical|entropy|epsilon|even|exhibits|exponent|failed|formulation|frac|gamma|geq|grows|h_w|have|higher|independent|insight|integers|intercept|key|larger|leq|local|log|log_|logarithmic|logarithmically|mathbb|means|more|normalized|not|opposite|original|p_n|partition|position|product|rather|ratio|refined|residual|reveals|samples|satisfy|scale|sensitivity|separation|sign|simple|size|space|specifically|stable|structure|sum_|text|than|their|two|universal|var|weight|window::Goldbach Partition Entropy-Compression Scale-Dependent Duality Law",
-    "goldbach_partitions::local|logarithmic|smoothness::any|bounded|can|characterized|constant|depend|difference|does|even|function|goldbach|integer|leq|local|log|logarithmic|logarithmically|mathematically|not|partition|scales|second|should|size|small|smoothness|specifically|window::Goldbach Partition Local Smoothness Law with Logarithmic Scaling",
-    "modular_bias_mod10::accumulation|degeneracy|linear|phase|spectral::0178|017837|022852|2285|89186|accumulates|accumulator|alpha|approx|asymptotic|beta|bias|bmod|calibration|captures|causing|cdot|collapse|components|corrections|critical|data|degeneracy|delta_|density|diagnosis|distribution|due|empirical|exactly|exhibit|exhibits|falsified|frac|g_i|gap|grows|growth|hidden|identically|law|leading|left|limit|linear|linearly|log|logarithmically|making|mathcal|matrix|measure|mod|modulated|near|negative|normalized|not|original|p_i|perfect|phase|phenomena|phi|psi|ratio|refined|residue|residues|reveals|right|scales|sin|sine|spec|spectral|sqrt|strongly|sub|suggests|sum_|symmetry|systematic|text|three|times|transition|universal|values|weighted::Prime Residue Spectral Degeneracy with Linear Gap-Phase Accumulation",
-    "chebyshev_race::bias|cram|decay|oscillatory|separation::above|approx|arithmetic|around|attractor|below|beta_|bias|but|cdot|chebyshev|chi_4|compressed|constant|cos|cram|critical|decay|delta|discrete|driven|elevation|exhibits|fluctuations|frac|gamma_1|imaginary|irregular|lead|left|local|mathbb|mean|model|monotonic|non|normalized|null|oscillations|oscillatory|part|persistent|phase|phi|race|random|refined|right|rubinstein|sarnak|satisfies|scales|separation|sigma|sigma_0|signal|significantly|specifically|spectrum|sqrt|stable|statistic|std|text|trivial|true|variance|zero::Chebyshev Race Bias Oscillatory Decay with Cram\u00e9r Separation Law",
-    "prime_constellations::class|convergence|oscillation|stabilized|triplet|variance::958|actually|asymptotically|average|because|below|bias|biases|both|bounded|but|cancel|captures|cdot|class|comparable|competing|constant|contradicting|controls|convergence|converges|correction|cram|create|data|decay|delta|delta_|dependent|differential|direction|distinguishable|distributions|does|driven|dyadic|effect|empirical|equal|equally|exceed|excess|exhibits|explanation|failed|fluctuations|follow|frac|framework|geq|hardy|have|identical|indicating|infty|initial|insight|instead|key|larger|law|left|leq|lim_|littlewood|log|logarithmic|mathfrak|mean|mechanistic|modular|modulo|monotonic|monotonically|multi|must|noise|normalization|normalized|not|null|oscillate|oscillations|oscillatory|patterns|pi_|probable|prod_|products|quad|random|rather|ratio|ratios|real|refined|residue|reveals|rho|right|running|scale|scales|separation|series|showed|simple|singular|small|some|specific|specifically|sqrt|stabilization|stabilizes|structured|sum_|systematic|text|than|transient|true|unity|var|variance|via|was|zero::Prime Triplet Residue-Class Oscillation Law with Variance-Stabilized Convergence",
-    "goldbach_partitions::cram|null|rank|series|singular|spearman|superiority::6601618|acute|approx|baseline|because|beyond|c_2|comet|convolution|correlation|count|cram|denote|density|deterministic|divisibility|even|exceeds|frac|goldbach|growth|hardy|littlewood|mathfrak|mathrm|mid|modulates|partition|predictor|prod_|random|rank|rho_s|scales|series|singular|small|spearman|strictly|text|true|widehat::Goldbach Singular-Series Spearman Rank Superiority over Cram\u00e9r Null",
-    "multiplicative_walk::density|euler|factor|product|smallest::assignment|asymptotic|converges|delta|denote|density|distance|each|euler|exclusion|factor|frac|inclusion|integer|integers|its|least|left|mid|min|multiplicative|operatorname|prod_|product|random|rapidly|right|scales|separating|sieve|spf|strictly|text|total|uniform|variation::Smallest Prime Factor Euler-Product Asymptotic Density Law",
-    "smooth_numbers::dickman|maximal|quadratic::153871|240000|36929|6206|against|approx|baseline|bernoulli|bigl|bigr|boxed|consecutive|density|dickman|equivalently|error|expected|fixed|frac|gap|gives|heuristic|integers|large|law|left|log|maximal|normalized|not|null|observed|order|poisson|pred|prediction|predicts|prompt|proposed|psi|qquad|quadratic|relative|rho_u|right|roughly|same|satisfy|should|smaller|smooth|snapshot|suppression|than|thus|while::Dickman Quadratic Maximal-Gap Law",
-    "multiplicative_walk::antisymmetric|bius|cancellation::1000|annihilated|antisymmetric|approx|arithmetic|baseline|behavior|below|beyond|bius|both|bound|but|cancellation|cdot|claims|compensation|completely|constraints|contrast|coordinated|correlation|count|create|destructive|distinct|exhibit|expectation|expected|factor|factors|frac|function|fundamental|have|holds|however|independence|independent|interference|joint|lambda|linking|liouville|lower|magnitudes|mathbb|measure|mid|multiplicative|multiplicity|naive|null|omega|opposite|opposition|oscillation|our|parity|phi|predicts|quad|quantifying|r_1|r_2|r_i|rademacher|random|reduces|regime|representing|scale|sgn|sign|signs|specifically|sqrt|squarefree|squares|structure|systematically|text|their|theorem|through|total|universally|value|var|walk|walks|whenever|while::M\u00f6bius-Liouville Antisymmetric Cancellation Law",
-    "chebyshev_race::arithmetic|constant|drift|lead|nonresidue|saturation::000|400|400000|above|accessible|arithmetic|assigned|baseline|below|bias|borrows|bulk|chebyshev|class|combined|computed|concentrated|constant|contrast|contribution|control|converges|cram|cramer_random_primes|data|decaying|deep|degenerate|density|deterministic|deviations|distribution|dominated|drift|each|effect|empirical|equivalently|every|exactly|fail|far|function|generic|governed|grows|identical|law|low|lying|mandatory|mass|mean|mechanism|mod|model|must|naive|noise|nonresidue|normalized|not|null|obeys|observed|oscillation|oscillatory|outlier|persistent|pinned|pnt|point|positive|prediction|predicts|producing|proving|race|rather|regime|requires|residue|residues|reversal|root|rubinstein|sarnak|saturating|saturation|scale|scales|sign|single|sit|sketch|spread|square|standard|statistic|stays|structure|suggest|sum|tail|than|tighter|uniform|uniformly|vanishing|variance|whose|within|yield|zero|zeros::Nonresidue-Lead Saturation Law with Arithmetic Drift Constant \u03bc",
-    "chebyshev_race::calibrated|null|random|saturation|suppressed|variance::1015|156|205|475|adds|approx|arithmetic|ast|bar|based|below|bias|broken|came|category|cdot|clause|constraint|content|contradicted|contrast|control|correct|cram|data|delta|delta_|demanding|deterministic|diagnosis|direction|drift|ensemble|error|evidence|exceed|factor|failure|far|fixed|floor|four|frac|fresh|generic|genuinely|has|iid|iii|inter|itself|law|many|martingale|mathbb|mean|mean_cram|means|median|mis|mod|more|must|n_1|n_2|near|noise|non|not|null|observed|operatorname|opposite|out|path|per|plus|point|positions|prediction|qquad|quad|quasi|random|real|realization|refined|regular|rejection|relative|replaces|residue|residues|sample|sat|satisfied|saturation|scale|scales|seeds|sem|separation|sequence|sigma_|sign|signal|sim|single|solely|specified|sqrt|stability|stable|std|suppressed|suppression|test|tests|text|than|their|therefore|threshold|tightens|triggered|trivial|trivial_null|triviality|unbiased|uniform|unit|var|variable|variance|verdict|walk|was|which|widening|window|zero::Variance-Suppressed Saturation Law with Random-Walk-Calibrated Null",
-    "gap_dynamics::anti|persistence|ratio|sexy|sgap::alone|anti|approx|arithmetic|consecutive|cram|density|distribution|effect|equivalently|explained|frac|frequent|g_i|gap|gaps|generic|genuine|gives|i_i|indicator|less|marginal|mathbf|mid|model|multiset|n_6|nor|not|number|order|p_i|persistence|predicted|random|ratio|same|scale|sexy|shuf|shuffled|than|uniformly|version|within::Sexy-Gap Anti-Persistence Ratio (SGAP)",
-    "gap_dynamics::anti|constant|hardy|littlewood|persistence|sexy|sgac::821|already|anti|approx|arithmetic|asymptotic|because|below|bound|consecutive|constant|control|correct|dipped|due|effect|exact|expectation|failed|finite|frac|g_i|gap|genuine|given|hardy|hypergeometric|initial|itself|law|left|littlewood|longrightarrow|mu_|multiset|n_6|noise|null|only|p_i|patterns|persistence|present|prod_|qquad|right|sample|separation|series|shuf|shuffled|singular|stays|thus|uniformly|was|while|within::Hardy\u2013Littlewood Sexy-Gap Anti-Persistence Constant (HL-SGAC)",
     "smooth_numbers::clustering|dichotomy|dickman::above|anti|approx|becomes|below|bound|cdot|chinese|claims|cluster|clustering|consecutive|constraints|correlations|critical|denotes|density|detectable|dickman|distribution|enforces|enough|exhibit|exists|frac|friable|gap|gaps|hypothesis|independently|integers|intuition|like|local|mathbb|mathcal|model|more|multiplicative|null|our|parameter|periodic|physical|poisson|poissonian|probability|products|quasi|random|randomness|ratio|regardless|regime|regular|regularity|remainder|rho|satisfy|selecting|should|small|smooth|smoothness|spacing|sparse|structure|sub|super|text|than|theorem|there|thinning|tightly|u_c|uniform|vanish|var|variance|via::Smooth-Gap Clustering Dichotomy at the Dickman Transition",
     "smooth_numbers::correlation|number|regularity|via::actual|alpha|amplification|anti|approx|approximate|averaging|baseline|behavior|beta|bias|but|careful|cdot|chinese|computed|consistency|consistent|constant|contrast|correlation|count|critical|data|defect|delta_|density|dependent|detectable|deviation|dispersion|distributions|empirical|examination|excess|exhibit|fluctuations|frac|gap|gaps|grows|however|hypothesis|induces|initial|integers|interference|key|log|logarithmically|magnitude|matched|mathcal|misidentified|multi|multiplicative|near|normalized|null|numbers|our|parameter|pattern|patterns|poisson|poissonian|positive|predictions|predicts|random|ratio|refined|reflecting|reg|regime|regimes|regularity|relative|remainder|reveals|scale|scales|sequences|should|shows|shuffled|sign|significant|slight|smooth|sqrt|statistics|structure|subtle|systematic|tested|text|theorem|thinned|thinning|universal|variance|via|weak|yield::Smooth-Number Gap Regularity via Multiplicative Sieve Correlation",
     "modular_bias_mod10::constants|hierarchy|lag|logarithmic|renormalization|repulsion::054|09305|admit|also|anti|approx|autocorrelation|bands|both|c_1|c_2|c_3|c_k|cdot|constants|contrast|control|converge|cram|data|decay|e_k|equal|equiv|excess|far|frac|gives|hierarchy|infty|lag|lemke|level|like|lim_|mathbf|mechanism|mod|narrow|noise|null|observed|oliver|overlap|p_n|pinned|pmod|predicts|qquad|r_1|r_2|r_3|r_k|random|ratios|real|renormalized|residues|rigid|scales|sim|snapshot|soundararajan|sqrt|sum_|synthetic|text|times|times10|trivial_null|triviality|two|values::Logarithmic Renormalization of the Lag-Hierarchy Residue Repulsion Constants",
@@ -1925,6 +1908,23 @@
     "modular_bias_mod10::coefficient|eigenvalue|positive|second::also|approx|asserts|baseline|change|coefficient|consecutive|constant|converges|counter|cram|effect|eigenvalue|empirical|every|evidence|exhibits|frac|initial|instead|lambda_2|large|larger|largest|law|left|log|magnitude|matrix|max|min|modulo|normalized|not|null|overline|positive|predicted|qquad|random|ratio|real|refined|repulsion|residues|restricted|right|row|same|scale|scales|scaling|second|separated|separation|shows|sign|sufficiently|t_x|text|thus|times|times4|transition|true|window::Positive Second-Eigenvalue Coefficient Law for mod-10 Prime Transitions",
     "smooth_numbers::arc|exponential|integers|major|msma|saddle|sums::alpha|approx0|arc|baseline|baselines|behaves|bias|cardinality|cdot|coefficient|consequences|const|control|controls|coprime|crude|density|distinct|divisibility|every|exact|exponent|factors|fitted|form|formula|frac|frac1|free|friable|hat|hildebrand|identity|input|integers|major|mapsto|matched|mean|mid|modulus|msma|multiplicative|multiplicatively|nothing|numerators|only|order|parameter|point|positive|prediction|prod_|product|psi|ramanujan|random|rather|residues|root|saddle|same|second|since|spectrum|squarefree|standard|strictly|sum|sum_|tenenbaum|text|than|then|therefore|uniform|varphi|which|zero::Multiplicative Saddle Major-Arc Law (MSMA) for Exponential Sums over Friable Integers",
     "zeta_harmonics::arithmetic|correlation|excess|gue|lag|mlat|multi|tail::1000|2000|3000|against|alone|anti|approx|arithmetic|asc|asymptotics|autocorrelation|baseline|calibrated|carry|collapse|component|conjectures|constrains|contrasts|correlation|decaying|definite|destroys|dyson|error|exceed|excess|fixes|frac|full|gamma_|gamma_k|generic|gue|here|itself|just|kernel|lacks|lag|langle|law|lhr|long|matching|mlat|montgomery|must|negative|noise|normalized|not|null|only|onto|orbit|ordering|origin|orthogonal|otherwise|out|part|permuting|positive|power|predicted|prediction|profile|qquad|range|rangle|rangle_|raw|rho_|s_k|sample|scales|separation|shuf|shuffle|shuffled|sim|sine|single|slower|spacing|spacings|spectral|stable|standard|structured|sufficient|tail|text|times|tolerance|top|trivial_null|triviality|unfolded|value|verdict|which|wide|within|zero|zeros|zeta::Multi-Lag Arithmetic Tail Law (MLAT) \u2014 Power-Law Excess Spacing Correlation of Zeta Zeros over GUE",
-    "modular_bias_mod30::class|cram|inversion|mass|reversal|sexy|sign|twin::2c_2|approx|arithmetic|asserts|baseline|boost|class|cram|decay|delta|dots|each|equiv|even|exceed|frac|g_n|gap|gaps|genuine|geometric|gives|hardy|heuristic|integer|lambda|littlewood|log|mass|mathfrak|mid|null|overcomes|overline|p_n|pmod|predicted|prod_|qquad|quantitatively|ratio|real|residue|reversal|series|sign|since|singular|smallest|tracking|value|whereas|while::Sexy-over-Twin Gap-Class Mass Inversion Law with Cram\u00e9r Sign Reversal"
+    "modular_bias_mod30::class|cram|inversion|mass|reversal|sexy|sign|twin::2c_2|approx|arithmetic|asserts|baseline|boost|class|cram|decay|delta|dots|each|equiv|even|exceed|frac|g_n|gap|gaps|genuine|geometric|gives|hardy|heuristic|integer|lambda|littlewood|log|mass|mathfrak|mid|null|overcomes|overline|p_n|pmod|predicted|prod_|qquad|quantitatively|ratio|real|residue|reversal|series|sign|since|singular|smallest|tracking|value|whereas|while::Sexy-over-Twin Gap-Class Mass Inversion Law with Cram\u00e9r Sign Reversal",
+    "gap_dynamics::count|floor|form|hardy|integral|littlewood|noise|pair::200|2c_2|already|arithmetic|asymp|badly|because|bias|cdot|confirmed|consecutive|contrast|control|counts|cram|density|distance|dots|equiv1|error|even|fail|flat|floor|form|frac|gap|generic|hardy|has|i_d|infty|int_2|integral|its|laws|like|littlewood|logarithm|matched|mathfrak|median|mid|n_d|naive|noise|normalized|not|null|one|ones|only|operatorname|order|orthogonal|p_d|pairs|pi_c|poisson|prediction|predictor|prod_|qquad|random|reach|relative|removes|residual|scale|series|should|shows|singular|sits|sqrt|structure|systematic|text|then|theta|transition|two|z_d::Integral-Form Hardy\u2013Littlewood Pair-Count Noise-Floor Law (HL-NF)",
+    "gap_dynamics::adic|arithmetic|aware|carries|carry|control|cram|flat|hardy|littlewood|only|series|singular::003|113|210|2c_2|2fi|2i_d|707|about|absolute|against|approx|approx0|approx1|approx2|arithmetic|aware|because|behaves|best|both|check|constant|content|control|count|cram|density|dependence|diagnosis|equiv|even|every|explains|factor|fail|failed|fails|flat|frac|gives|growing|i_d|independent|int_2|law|le2|like|matches|matching|mathbb|mathfrak|median|mid|model|n_d|naive|not|null|observed|odd|only|operatorname|part|parts|passed|pi_c|prediction|predictor|prod_|pure|real|refined|regressing|regression|rho_d|right|scale|scales|score|separation|series|sieve|since|singular|slope|sqrt|sum|sum_|text|their|then|therefore|those|total|typical|value|values|was|which|wrong::Sieve-Aware Hardy\u2013Littlewood Law: the Cram\u00e9r control carries a flat 2-adic singular series, and only primes carry the ar",
+    "prime_constellations::cascade|deficit|gdcl|geometric|growth|log|order|per|series|singular|weighted::00717|99285|admissible|c_k|cascade|conjecture_name|constellation|count|data|deficit|gdcl|geometric|gives|growth|hardy|integral|law|littlewood|log|mathematical_formulation|observed|order|per|series|singular|snapshot|tuple|weighted::Geometric Deficit Cascade Law (GDCL) \u2014 Singular-Series-Weighted Log-Deficit Growth \u03bb \u2248 5 per Tuple Order",
+    "prime_constellations::cascade|deficit|growth|not|offset|saturation|series|singular|sssl::007|038|040|1526|3204|355|693|694|779|8587|a_k|above|admissible|almost|approaching|approx|arithmetic|because|below|boxed|carry|cascade|consistent|constant|contrast|correction|counter|counts|cram|data|decay|deficits|delta_2|delta_3|delta_4|delta_k|empirical|every|evidence|exactly|fingerprint|frac|full|genuine|geometric|growth|had|hardy|initial|int_2|invariant|lack|lambda|lambda_|law|left|littlewood|local|log|longrightarrow|match|mathcal|mathfrak|measured|monotonically|negative|not|nu_p|null|observed|positive|predicted|prediction|qquad|quad|random|ratio|ratios|real|refined|relative|residual|reveals|rho_k|right|satisfy|saturation|scale|scales|secondary|separates|separation|series|show|shrinks|sign|singular|sit|sssl|stable|structure|term|text|tfrac|their|they|to0|to1|trivial|true|tuples|unbounded|varepsilon_3|varepsilon_4|varepsilon_k|what|whereas|wrong::Singular-Series Saturation Law (SSSL) \u2014 Deficit Offset, Not Cascade Growth",
+    "smooth_numbers::dickman|dmgs|maximal|shift::5772156649|arithmetic|asymptotic|baseline|bigl|bigr|consecutive|constant|contrast|converges|density|dickman|downward|effect|equivalently|euler|exactly|exhibit|expected|fixed|fluctuation|frac|gamma|gap|generic|genuine|integers|ldots|log|max|maximal|mean|normalized|not|null|numbers|one|parameter|points|psi|rand|random|relative|set|shift|smooth|systematic|thus|uniform|whose::Dickman Maximal-Gap Shift Law (DMGS)",
+    "smooth_numbers::dickman|jacobsthal|mdjgl|multi|scale::0376|against|approx|arithmetic|baseline|behaviour|bigl|bigr|calibrating|chosen|contrast|correct|covering|cram|curvature|data|dickman|downward|empirical|equivalently|exhibit|factor|far|fixed|four|frac|gamma|gap|governed|grows|here|instead|introduces|jacobsthal|large|law|log|match|max|maximal|mean|multi|normalized|null|numbers|old|overestimates|points|primorial|psi|rand|random|refined|reflecting|rigidity|satisfies|scale|scales|set|shift|show|sim|small|smooth|systematic|systematically|which|while|whose|worse|yields::Multi-Scale Dickman\u2013Jacobsthal Gap Law (MDJGL)",
+    "prime_powers::bounded|ces|character|classes|dirichlet|factor|least|lpf|mean|rigidity::2n_0|among|averaging|bar|baseline|below|big|bigl|bigr|bius|bounded|c_p|can|ces|character|chi|class|consequences|contrast|cram|diffusive|dirichlet|dyadic|each|equidistribution|every|exact|exactly|examples|factor|fixed|fluctuations|follow|frac1k|generic|gives|has|here|heuristic|identity|including|instead|inversion|label|langle|lfloor|longrightarrow|lpf|makes|many|mathrm|mean|members|mid|mod|n_0|naive|nonzero|not|null|odd|order|pair|period|periodic|permutes|prediction|predicts|primitive|prod_|product|qquad|rangle_|rational|real|rfloor|shuffled|sim|size|some|sqrt|substack|sum|sum_|thousands|two|uniform|values|whenever|window|written::Ces\u00e0ro Character-Mean Law for Least-Prime-Factor Classes (Bounded Dirichlet-Character Rigidity of lpf = p)",
+    "prime_powers::ces|characters|classes|dirichlet|exponent|factor|least|mean|null|periodic|rigidity|separation::against|bar|because|big|bound|boundedness|chi|class|deterministic|even|exact|frac|frac1k|frac1l|has|holds|includes|kp_|langle|lfloor|log|lpf|m_2|mathrm|mean|mid|mod|n_0|neq0|nonzero|null|numbers|odd|one|only|period|periodic|periodicity|primitive|prod_|qquad|quad|random|rangle_w|real|rfloor|rms|rms_null|rms_obs|rms_w|satisfies|sign|sim|slope|sqrt|sum|sum_|sup_n|text|while|window|writing::Periodic-Rigidity and Ces\u00e0ro-Mean Law for Dirichlet Characters on Least-Prime-Factor Classes, with a \u221aN Null-Separation ",
+    "modular_bias_mod30::chirality|conditional|fixed|non|orbit|uniformity|within::admissible|alignment|argmax|arithmetic|biases|bmod|c_g|c_i|can|cell|cells|chirality|class|classes|concern|conditional|conditions|construction|correlation|cram|distribution|equiv|every|exact|exactly|examines|exchangeable|exhibit|fixed|fluctuations|forbidden|frac|g_n|gap|genuine|geometric|hardy|has|hence|identical|identity|independent|k_g|laboratory|lands|laws|littlewood|mathcal|matrix|max_i|multinomial|must|next|noise|non|not|null|number|occupancy|occupies|one|orbit|order|orthogonal|p_n|pair|partner|persistent|pmod|preceding|prediction|prior|probability|produce|pure|qquad|r_n|real|regardless|residue|scale|scales|series|sexy|sim|since|singular|sqrt|stable|third|to1|to11|to13|to17|to19|to23|to29|to7|transition|twin|unconditioned|uniform|value|whenever|which|within|z_i::Within-Gap Residue-Orbit Chirality Law (Fixed-Gap Conditional Non-Uniformity)",
+    "chebyshev_race::convergence|inverse|islcl|log|sqrt::bias|chebyshev|conjecture_name|constants|convergence|delta|exist|frac|infty|inverse|islcl|law|log|mathematical_formulation|mod|normalized|qquad|race|rubinstein|sarnak|sqrt|sum_|there::Inverse-Sqrt-Log Convergence Law for the Mod-12 Chebyshev Race (ISLCL-12)",
+    "chebyshev_race::bias|plateau|sbp|stable::assumed|bias|chebyshev|conjecture_name|convergence|delta|empirical|frac|infty|initial|inverse|islcl|law|log|mathematical_formulation|mod|plateau|qquad|race|root|sbp|scale|smooth|sqrt|square|stable|sum_::Stable Bias Plateau Law for the Mod-12 Chebyshev Race (SBP-12)",
+    "zeta_harmonics::above|diagonal|explicit|formula|free|montgomery|parameter|residuals|tail|ter|threshold|truncated|variance::100|after|alpha|arithmetic|average|baselines|because|big|calibrated|cancel|cannot|consecutive|control|cram|diagonal|exact|explicit|factor|fitted|form|formula|frac|frac1|free|gamma|gamma_|gamma_k|ge1|has|here|identical|instead|keeping|landau|langle|law|log|magnitude|mathcal|mathrm|mean|midpoint|miss|montgomery|non|normalise|off|one|only|order|orders|pair|parameter|plain|plateau|prediction|psi|psi_0|r_t|random|rangle_|reproduce|residual|rho|scale|scales|should|sim|sqrt|square|statement|sum|sum_|tail|terms|tfrac12|tfrac14|transferred|trivial|truncation|type|uniformly|using|variance|why|write|x_1|x_2|zero|zeros|zeta::Tail-Variance Law for Truncated Explicit-Formula Residuals (TV-TER) \u2014 Parameter-Free (ln(T/2\u03c0)+1)/(\u03c0T) Diagonal Law abov",
+    "zeta_harmonics::band|diagonal|fluctuation|kernel|pair|resolved|tail|ter|window::001|020|100|142|1e5|1e6|1e7|237|2900|956|about|accurate|alpha|applies|approx|approx0|approx2|average|band|bar|because|biased|big|boxed|cancel|cannot|cells|claim|contrast|counter|cram|cutoff|delta|diag|diagnosis|diagonal|e_m|earlier|eff|emp|ensemble|error|every|evidence|exact|expected|factor|factors|failed|failure|finite|fitted|fixed|flip|fluctuation|frac|free|gamma|gave|ge3|gives|greater|has|here|holds|incoherent|its|law|length|like|ln10|mathbb|mathcal|mathrm|mean|means|midpoint|miss|montgomery|must|neighbouring|neighbours|not|null|only|order|out|pair|parameter|passed|phases|plateau|qquad|quad|r_t|random|rather|ratio|ratios|refined|relative|reproduce|residual|rho|rms|same|scale|show|shrinks|sigma|sign|sim1|sim240|sinc|spacing|sqrt|square|sum|sum_|sum_k|suppress|tail|term|terms|text|tfrac|than|then|there|therefore|tolerance|treating|underbrace|uniform|used|vanishes|varepsilon|variance|was|what|which|win|window|write|zeros::Window-Resolved Diagonal Tail Law with a Pair-Kernel Fluctuation Band (WR-TV-TER)",
+    "multiplicative_walk::bias|cram|drift|lya|mean|normalized|occupation|one|separated|sided::567|accessible|against|almost|also|arcsine|arithmetic|around|band|bias|broken|but|cancel|cannot|cascade|cdot10|confirmed|consistent|contrast|contribution|control|cram|cramer_mobius_liouville|decade|declared|difference|drift|empirical|every|evidence|exactly|exceed|exclusively|extremum|f_l|fails|fixes|floor|frac|fraction|fractions|free|g_k|ge2|ge3|half|hold|integers|just|kernel|lambda|law|leading|level|lie|line|liouville|log|logarithmic|mathcal|max_|mean|means|mertens|mu_|mu_l|mu_m|multiplicative|must|n_s|negative|non|normalized|not|null|occupation|occupies|one|order|oscillates|out|pins|point|qquad|quantitative|random|resolution|sample|sampled|scale|scales|seed|seeds|separation|sidedness|sign|snapshot|spaced|sqrt|squarefull|stable|straddling|sum_|supplies|systematically|term|terms|their|trivial_null|unlike|values|verdict|walk|which|while|whose|worst|zero::One-Sided Occupation Drift Law for the Normalized P\u00f3lya\u2013Liouville Walk (L-Bias vs Zero-Mean Mertens, Cram\u00e9r-Separated)",
+    "multiplicative_walk::cascade|coupling|drift|level|negative|scale|scc|squarefull|ssd|stable::006|042|660|672|679|688|689|_null|achieving|actually|alone|also|any|arcsine|aware|band|because|bius|cannot|cascade|centered|component|consistent|constant|construction|contradicts|contrast|correct|correlated|correlation|coupling|cram|cross|crossing|cumsum|data|decades|diagnosis|distributed|draws|drift|drifting|empirical|every|exact|exceed|f_l|f_null|failed|failure|features|field|fingerprint|fixed|fluctuations|forces|form|four|fraction|fractions|g3f|gate|genuinely|giving|guarantees|half|has|heuristics|identity|independent|independently|indistinguishable|initial|invariant|invisible|its|jointly|large|law|level|lie|like|log|max|max_k|mean|means|mertens|min_k|multiplicative|n_s|near|negative|neither|non|nor|normalized|not|null|occupation|often|old|one|order|out|pearson|per|plus|produce|produces|random|randomizes|range|real|refined|rejected|requirement|sample|samples|scale|scc|second|seed|seeds|separate|separates|sequence|should|shows|sided|sign|signal|single|spaced|spread|squarefull|ssd|stability|stable|statement|statistic|steps|strongly|table|then|threshold|time|trivial|true|two|typically|vectors|verdict|violates|walk|walks|what|while|why|wildly|within|worse|zcr|zero::Scale-Stable Negative Drift Level with Squarefull-Cascade L\u2013M Coupling (SSD\u2013SCC Law)",
+    "goldbach_partitions::gcrt|tracking::approx|asymmetry|baseline|being|bias|bmod|cancels|chebyshev|class|classes|common|contrast|cram|delta|density|derivation|disjoint|equidistributed|equiv|error|even|every|factor|frac|given|goldbach|hardy|have|independent|leaving|littlewood|matches|mean|midpoint|mod|must|non|normalized|null|only|partition|pmod|race|random|real|residue|rho|separates|should|splitting|statistical|tracks|trivial|two|within::Goldbach Chebyshev-Residue Tracking Law (GCRT)",
+    "goldbach_partitions::gcmt|mean|tracking::asymmetry|asymp|bias|bigl|bigr|bmod|both|but|chebyshev|correct|correlation|count|cram|delta|deviation|ensemble|equiv|even|fluctuate|fluctuation|frac|gives|goldbach|hardy|has|interval|leading|left|littlewood|log|mathbb|mathcal|may|mean|more|negative|observable|overline|partitions|pmod|pointwise|qquad|race|random|real|realization|residue|respectively|right|separates|significantly|single|sqrt|standard|sum_|term|text|than|then|thus|varepsilon|weak|while|zero::Goldbach\u2013Chebyshev Mean Tracking Law (GCMT)"
   ]
 }
